@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gdotaccent" format="2">
+  <advance width="638.0" />
+  <unicode hex="0121" />
+  <anchor x="328.75" y="678.375" name="top" />
+  <outline>
+    <component base="g" />
+    <component base="dotaccentcomb" xOffset="209.438" />
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

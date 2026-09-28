@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="abreve" format="2">
+  <advance width="635.5" />
+  <unicode hex="0103" />
+  <anchor x="281.0" y="0.0" name="bottom" />
+  <anchor x="474.8" y="0.0" name="ogonek" />
+  <anchor x="284.2" y="684.0375" name="top" />
+  <outline>
+    <component base="a" />
+    <component base="brevecomb" xOffset="85.5" />
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

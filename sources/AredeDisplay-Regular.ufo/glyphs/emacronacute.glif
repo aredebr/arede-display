@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacronacute" format="2">
+  <advance width="613.5" />
+  <unicode hex="1E17" />
+  <anchor x="304.1" y="0.0" name="bottom" />
+  <anchor x="388.4" y="0.0" name="ogonek" />
+  <anchor x="301.1" y="660.85" name="top" />
+  <outline>
+    <component base="e" />
+    <component base="macroncomb" xOffset="106.0" />
+    <component base="acutecomb" xOffset="192.5" yOffset="166.75" />
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

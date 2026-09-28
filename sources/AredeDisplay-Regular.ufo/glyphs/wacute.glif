@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wacute" format="2">
+  <advance width="788.5" />
+  <unicode hex="1E83" />
+  <anchor x="394.25" y="494.125" name="top" />
+  <outline>
+    <component base="w" />
+    <component base="acutecomb" xOffset="280.688" />
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

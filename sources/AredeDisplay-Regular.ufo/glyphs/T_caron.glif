@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tcaron" format="2">
+  <advance width="588.0" />
+  <unicode hex="0164" />
+  <anchor x="294.1875" y="0.0" name="bottom" />
+  <anchor x="294.0" y="494.125" name="strokeC" />
+  <anchor x="294.0" y="855.0625" name="top" />
+  <outline>
+    <component base="T" />
+    <component base="caroncomb.case" xOffset="62.938" />
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>
