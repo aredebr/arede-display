@@ -5,13 +5,13 @@
   <outline>
     <contour>
       <point x="69.0" y="0.0" type="line"/>
-      <point x="182.39999389648438" y="0.0" type="line"/>
-      <point x="182.39999389648438" y="315.95001220703125" type="line"/>
-      <point x="477.0" y="315.95001220703125" type="line"/>
-      <point x="477.0" y="412.04998779296875" type="line"/>
-      <point x="182.39999389648438" y="412.04998779296875" type="line"/>
-      <point x="182.39999389648438" y="603.9000244140625" type="line"/>
-      <point x="505.0" y="603.9000244140625" type="line"/>
+      <point x="182.4" y="0.0" type="line"/>
+      <point x="182.4" y="315.95" type="line"/>
+      <point x="477.0" y="315.95" type="line"/>
+      <point x="477.0" y="412.05" type="line"/>
+      <point x="182.4" y="412.05" type="line"/>
+      <point x="182.4" y="603.9" type="line"/>
+      <point x="505.0" y="603.9" type="line"/>
       <point x="505.0" y="700.0" type="line"/>
       <point x="69.0" y="700.0" type="line"/>
     </contour>

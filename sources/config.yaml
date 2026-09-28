@@ -1,0 +1,12 @@
+# gftools builder configuration (https://github.com/googlefonts/gftools)
+# Build with: gftools builder sources/config.yaml
+sources:
+  - AredeDisplay-Regular.ufo
+familyName: Arede Display
+buildVariable: false
+buildStatic: true
+buildOTF: true
+buildTTF: true
+buildWebfont: true
+autohintTTF: false
+outputDir: ../fonts

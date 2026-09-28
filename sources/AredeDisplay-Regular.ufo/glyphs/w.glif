@@ -2,23 +2,24 @@
 <glyph name="w" format="2">
   <advance width="788.5"/>
   <unicode hex="0077"/>
+  <anchor x="394.25" y="494.125" name="top"/>
   <outline>
     <contour>
       <point x="120.875" y="0.0" type="line"/>
       <point x="310.375" y="0.0" type="line"/>
-      <point x="382.29998779296875" y="398.1000061035156" type="line"/>
-      <point x="406.20001220703125" y="398.1000061035156" type="line"/>
+      <point x="382.3" y="398.1" type="line"/>
+      <point x="406.2" y="398.1" type="line"/>
       <point x="478.125" y="0.0" type="line"/>
       <point x="667.625" y="0.0" type="line"/>
       <point x="745.125" y="494.125" type="line"/>
-      <point x="631.9375" y="494.125" type="line"/>
-      <point x="580.7000122070312" y="96.0" type="line"/>
-      <point x="557.7999877929688" y="96.0" type="line"/>
+      <point x="631.938" y="494.125" type="line"/>
+      <point x="580.7" y="96.0" type="line"/>
+      <point x="557.8" y="96.0" type="line"/>
       <point x="485.875" y="494.125" type="line"/>
       <point x="302.625" y="494.125" type="line"/>
-      <point x="230.6999969482422" y="96.0" type="line"/>
-      <point x="207.8000030517578" y="96.0" type="line"/>
-      <point x="156.5625" y="494.125" type="line"/>
+      <point x="230.7" y="96.0" type="line"/>
+      <point x="207.8" y="96.0" type="line"/>
+      <point x="156.562" y="494.125" type="line"/>
       <point x="43.375" y="494.125" type="line"/>
     </contour>
   </outline>

@@ -5,7 +5,24 @@
   <anchor x="132.1875" y="639.375" name="top" />
   <outline>
     <component base="jdotless" />
-    <component base="dotaccentcomb" xOffset="-35.625" yOffset="-39" />
+    <contour>
+      <point x="109.2" y="519" type="curve"/>
+      <point x="155.2" y="519" type="line"/>
+      <point x="182.7" y="519"/>
+      <point x="205.2" y="541.5"/>
+      <point x="205.2" y="569" type="curve"/>
+      <point x="205.2" y="615" type="line"/>
+      <point x="205.2" y="642.5"/>
+      <point x="182.7" y="665"/>
+      <point x="155.2" y="665" type="curve"/>
+      <point x="109.2" y="665" type="line"/>
+      <point x="81.7" y="665"/>
+      <point x="59.2" y="642.5"/>
+      <point x="59.2" y="615" type="curve"/>
+      <point x="59.2" y="569" type="line"/>
+      <point x="59.2" y="541.5"/>
+      <point x="81.7" y="519"/>
+    </contour>
   </outline>
   <lib>
     <dict>

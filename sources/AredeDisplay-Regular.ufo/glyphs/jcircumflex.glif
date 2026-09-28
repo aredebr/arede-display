@@ -6,7 +6,7 @@
   <anchor x="329.5625" y="608.25" name="side" />
   <outline>
     <component base="jdotless" />
-    <component base="circumflexcomb" xOffset="-146.812" />
+    <component base="circumflexcomb" xOffset="-98.312" />
   </outline>
   <lib>
     <dict>

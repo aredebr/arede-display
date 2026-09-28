@@ -2,13 +2,17 @@
 <glyph name="L" format="2">
   <advance width="542.9375"/>
   <unicode hex="004C"/>
+  <anchor x="293.875" y="0.0" name="bottom"/>
+  <anchor x="188.812" y="700.0" name="caron"/>
+  <anchor x="189.0" y="700.0" name="sidecaron"/>
+  <anchor x="129.188" y="700.0" name="top"/>
   <outline>
     <contour>
       <point x="69.0" y="0.0" type="line"/>
       <point x="518.0" y="0.0" type="line"/>
-      <point x="518.0" y="96.0999984741211" type="line"/>
-      <point x="182.39999389648438" y="96.0999984741211" type="line"/>
-      <point x="182.39999389648438" y="700.0" type="line"/>
+      <point x="518.0" y="96.1" type="line"/>
+      <point x="182.4" y="96.1" type="line"/>
+      <point x="182.4" y="700.0" type="line"/>
       <point x="69.0" y="700.0" type="line"/>
     </contour>
   </outline>

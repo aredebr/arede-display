@@ -4,7 +4,7 @@
   <anchor x="132.1875" y="494.125" name="top" />
   <outline>
     <component base="jdotless" />
-    <component base="acutecomb" xOffset="-29.875" />
+    <component base="acutecomb" xOffset="18.625" />
   </outline>
   <lib>
     <dict>
