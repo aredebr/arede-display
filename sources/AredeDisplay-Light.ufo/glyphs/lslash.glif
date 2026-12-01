@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="313.0"/>
+  <unicode hex="0142"/>
+  <note>
+lslash
+</note>
+  <outline>
+    <contour>
+      <point x="32.501" y="204.0" type="line"/>
+      <point x="302.5" y="349.0" type="line"/>
+      <point x="280.5" y="390.0" type="line"/>
+      <point x="10.5" y="245.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="126.5" y="0.0" type="line"/>
+      <point x="186.5" y="0.0" type="line"/>
+      <point x="186.5" y="661.0" type="line"/>
+      <point x="126.5" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:30:26</string>
+    </dict>
+  </lib>
+</glyph>

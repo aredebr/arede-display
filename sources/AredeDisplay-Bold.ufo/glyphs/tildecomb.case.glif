@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb.case" format="2">
+  <anchor x="221.091" y="661.0" name="_top"/>
+  <anchor x="221.091" y="825.731" name="top"/>
+  <outline>
+    <contour>
+      <point x="104.366" y="705.447" type="line"/>
+      <point x="120.269" y="725.161" type="line" smooth="yes"/>
+      <point x="132.563" y="740.401"/>
+      <point x="144.909" y="756.985"/>
+      <point x="166.548" y="756.985" type="curve" smooth="yes"/>
+      <point x="187.097" y="756.985"/>
+      <point x="200.398" y="742.354"/>
+      <point x="212.914" y="732.351" type="curve" smooth="yes"/>
+      <point x="235.548" y="714.262"/>
+      <point x="251.091" y="705.903"/>
+      <point x="283.183" y="705.903" type="curve" smooth="yes"/>
+      <point x="320.457" y="705.903"/>
+      <point x="347.005" y="723.72"/>
+      <point x="372.011" y="756.634" type="curve" smooth="yes"/>
+      <point x="404.011" y="798.72" type="line"/>
+      <point x="337.817" y="852.187" type="line"/>
+      <point x="322.005" y="832.566" type="line" smooth="yes"/>
+      <point x="309.717" y="817.318"/>
+      <point x="297.274" y="800.649"/>
+      <point x="275.634" y="800.649" type="curve" smooth="yes"/>
+      <point x="255.086" y="800.649"/>
+      <point x="241.786" y="815.282"/>
+      <point x="229.269" y="825.284" type="curve" smooth="yes"/>
+      <point x="206.634" y="843.372"/>
+      <point x="191.091" y="851.731"/>
+      <point x="159.0" y="851.731" type="curve" smooth="yes"/>
+      <point x="121.726" y="851.731"/>
+      <point x="95.177" y="833.914"/>
+      <point x="70.172" y="801.0" type="curve" smooth="yes"/>
+      <point x="38.172" y="758.914" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 21:46:27</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>440</integer>
+    </dict>
+  </lib>
+</glyph>

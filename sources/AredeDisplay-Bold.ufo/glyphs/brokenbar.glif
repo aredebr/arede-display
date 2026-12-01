@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brokenbar" format="2">
+  <advance width="225.376"/>
+  <unicode hex="00A6"/>
+  <note>
+brokenbar
+</note>
+  <outline>
+    <contour>
+      <point x="46.672" y="343.915" type="line"/>
+      <point x="178.704" y="343.915" type="line"/>
+      <point x="178.704" y="767.0" type="line"/>
+      <point x="46.672" y="767.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="46.672" y="-246.0" type="line"/>
+      <point x="178.704" y="-246.0" type="line"/>
+      <point x="178.704" y="186.126" type="line"/>
+      <point x="46.672" y="186.126" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

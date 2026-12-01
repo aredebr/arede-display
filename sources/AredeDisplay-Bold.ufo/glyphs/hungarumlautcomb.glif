@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb" format="2">
+  <unicode hex="030B"/>
+  <anchor x="183.431" y="468.106" name="_top"/>
+  <outline>
+    <contour>
+      <point x="197.662" y="515.937" type="line"/>
+      <point x="302.56" y="515.937" type="line"/>
+      <point x="395.387" y="662.242" type="line"/>
+      <point x="258.161" y="662.242" type="line"/>
+    </contour>
+    <contour>
+      <point x="38.172" y="515.937" type="line"/>
+      <point x="140.73" y="515.937" type="line"/>
+      <point x="210.04" y="662.242" type="line"/>
+      <point x="86.19" y="662.242" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>403</integer>
+    </dict>
+  </lib>
+</glyph>

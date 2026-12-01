@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="wcircumflex" format="2">
+  <advance width="773.0"/>
+  <unicode hex="0175"/>
+  <anchor x="386.5" y="486.0" name="top"/>
+  <anchor x="590.0" y="592.0" name="side"/>
+  <outline>
+    <component base="w"/>
+    <component base="circumflexcomb" xOffset="162.5" yOffset="28.808"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

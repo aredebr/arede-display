@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slashshortcomb" format="2">
+  <unicode hex="0337"/>
+  <anchor x="270.285" y="496.914" name="_top"/>
+  <outline>
+    <contour>
+      <point x="110.823" y="-72.188" type="line"/>
+      <point x="502.489" y="517.274" type="line"/>
+      <point x="429.839" y="565.376" type="line"/>
+      <point x="38.172" y="-24.086" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>485</integer>
+    </dict>
+  </lib>
+</glyph>

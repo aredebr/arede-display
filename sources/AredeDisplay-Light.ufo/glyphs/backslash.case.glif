@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash.case" format="2">
+  <advance width="363.0"/>
+  <note>
+backslash
+</note>
+  <outline>
+    <contour>
+      <point x="277.812" y="0.0" type="line"/>
+      <point x="344.5" y="0.0" type="line"/>
+      <point x="85.188" y="661.0" type="line"/>
+      <point x="18.5" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

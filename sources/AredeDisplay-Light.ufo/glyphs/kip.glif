@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kip" format="2">
+  <advance width="601.0"/>
+  <unicode hex="20AD"/>
+  <outline>
+    <contour>
+      <point x="99.699" y="0.0" type="line"/>
+      <point x="163.647" y="0.0" type="line"/>
+      <point x="163.647" y="307.509" type="line"/>
+      <point x="175.601" y="307.509" type="line"/>
+      <point x="508.37" y="0.0" type="line"/>
+      <point x="602.5" y="0.0" type="line"/>
+      <point x="230.352" y="334.199" type="line"/>
+      <point x="590.554" y="661.0" type="line"/>
+      <point x="497.425" y="661.0" type="line"/>
+      <point x="175.6" y="359.103" type="line"/>
+      <point x="163.647" y="359.103" type="line"/>
+      <point x="163.647" y="661.0" type="line"/>
+      <point x="99.699" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="14.5" y="307.195" type="line"/>
+      <point x="461.707" y="307.195" type="line"/>
+      <point x="461.707" y="359.418" type="line"/>
+      <point x="14.5" y="359.418" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>peso</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>K</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

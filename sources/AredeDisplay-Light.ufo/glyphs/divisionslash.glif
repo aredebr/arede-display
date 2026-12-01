@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divisionslash" format="2">
+  <advance width="342.0"/>
+  <unicode hex="2215"/>
+  <outline>
+    <contour>
+      <point x="-11.5" y="-140.0" type="line"/>
+      <point x="50.126" y="-140.0" type="line"/>
+      <point x="357.5" y="759.0" type="line"/>
+      <point x="295.874" y="759.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>slash</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>slash</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

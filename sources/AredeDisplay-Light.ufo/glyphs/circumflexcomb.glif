@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb" format="2">
+  <unicode hex="0302"/>
+  <anchor x="224.0" y="457.192" name="_top"/>
+  <anchor x="404.057" y="555.822" name="side"/>
+  <anchor x="224.0" y="631.539" name="top"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="520.303" type="line"/>
+      <point x="136.466" y="520.303" type="line"/>
+      <point x="218.621" y="603.355" type="line"/>
+      <point x="229.379" y="603.355" type="line"/>
+      <point x="311.534" y="520.303" type="line"/>
+      <point x="388.0" y="520.303" type="line"/>
+      <point x="260.307" y="649.145" type="line"/>
+      <point x="187.693" y="649.145" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>448</integer>
+    </dict>
+  </lib>
+</glyph>

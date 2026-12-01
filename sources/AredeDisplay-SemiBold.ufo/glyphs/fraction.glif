@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fraction" format="2">
+  <advance width="606.375"/>
+  <unicode hex="2044"/>
+  <outline>
+    <contour>
+      <point x="64.282" y="-8.334" type="line"/>
+      <point x="605.812" y="620.283" type="line"/>
+      <point x="542.093" y="669.334" type="line"/>
+      <point x="0.563" y="40.717" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

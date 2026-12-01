@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rupeeIndian" format="2">
+  <advance width="582.703"/>
+  <unicode hex="20B9"/>
+  <outline>
+    <contour>
+      <point x="311.005" y="0.0" type="line"/>
+      <point x="449.22" y="0.0" type="line"/>
+      <point x="449.22" y="185.526" type="line" smooth="yes"/>
+      <point x="449.22" y="239.517"/>
+      <point x="417.739" y="275.253"/>
+      <point x="365.129" y="278.11" type="curve"/>
+      <point x="365.129" y="289.518" type="line"/>
+      <point x="426.031" y="309.318"/>
+      <point x="466.032" y="354.121"/>
+      <point x="466.032" y="421.152" type="curve" smooth="yes"/>
+      <point x="466.032" y="489.035"/>
+      <point x="440.96" y="519.883"/>
+      <point x="403.86" y="542.486" type="curve"/>
+      <point x="403.86" y="554.206" type="line"/>
+      <point x="573.758" y="554.206" type="line"/>
+      <point x="573.758" y="661.0" type="line"/>
+      <point x="34.582" y="661.0" type="line"/>
+      <point x="34.582" y="544.231" type="line"/>
+      <point x="214.296" y="544.231" type="line" smooth="yes"/>
+      <point x="290.671" y="544.231"/>
+      <point x="330.0" y="511.723"/>
+      <point x="330.0" y="440.891" type="curve" smooth="yes"/>
+      <point x="330.0" y="370.059"/>
+      <point x="290.671" y="337.552"/>
+      <point x="214.296" y="337.552" type="curve" smooth="yes"/>
+      <point x="34.582" y="337.552" type="line"/>
+      <point x="34.582" y="212.678" type="line"/>
+      <point x="258.468" y="212.678" type="line" smooth="yes"/>
+      <point x="297.731" y="212.678"/>
+      <point x="311.005" y="193.454"/>
+      <point x="311.005" y="166.51" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="34.582" y="387.494" type="line"/>
+      <point x="573.758" y="387.494" type="line"/>
+      <point x="573.758" y="494.288" type="line"/>
+      <point x="34.582" y="494.288" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

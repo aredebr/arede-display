@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb" format="2">
+  <unicode hex="030C"/>
+  <anchor x="232.731" y="468.106" name="_top"/>
+  <anchor x="232.731" y="628.783" name="top"/>
+  <outline>
+    <contour>
+      <point x="156.042" y="515.937" type="line"/>
+      <point x="309.42" y="515.937" type="line"/>
+      <point x="427.29" y="662.242" type="line"/>
+      <point x="292.98" y="662.242" type="line"/>
+      <point x="241.385" y="594.47" type="line"/>
+      <point x="224.078" y="594.47" type="line"/>
+      <point x="172.482" y="662.242" type="line"/>
+      <point x="38.172" y="662.242" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>448</integer>
+    </dict>
+  </lib>
+</glyph>

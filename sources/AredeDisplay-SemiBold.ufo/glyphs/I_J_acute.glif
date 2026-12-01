@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="IJacute" format="2">
+  <advance width="694.875"/>
+  <unicode hex="E133"/>
+  <note>
+IJ
+</note>
+  <outline>
+    <contour>
+      <point x="348.194" y="-13.271" type="curve" smooth="yes"/>
+      <point x="494.773" y="-13.271"/>
+      <point x="581.891" y="61.72"/>
+      <point x="581.891" y="200.418" type="curve" smooth="yes"/>
+      <point x="581.891" y="553.242" type="line"/>
+      <point x="662.852" y="553.242" type="line"/>
+      <point x="662.852" y="660.825" type="line"/>
+      <point x="381.719" y="660.825" type="line"/>
+      <point x="381.719" y="553.242" type="line"/>
+      <point x="462.679" y="553.242" type="line"/>
+      <point x="462.679" y="200.418" type="line" smooth="yes"/>
+      <point x="462.679" y="135.909"/>
+      <point x="424.208" y="97.351"/>
+      <point x="345.152" y="97.351" type="curve" smooth="yes"/>
+      <point x="263.245" y="97.351"/>
+      <point x="220.547" y="136.759"/>
+      <point x="220.547" y="200.418" type="curve" smooth="yes"/>
+      <point x="220.547" y="219.45" type="line"/>
+      <point x="101.336" y="219.45" type="line"/>
+      <point x="101.336" y="200.418" type="line" smooth="yes"/>
+      <point x="101.336" y="64.706"/>
+      <point x="196.89" y="-13.271"/>
+    </contour>
+    <contour>
+      <point x="101.336" y="307.551" type="line"/>
+      <point x="220.547" y="307.551" type="line"/>
+      <point x="220.547" y="553.418" type="line"/>
+      <point x="301.508" y="553.418" type="line"/>
+      <point x="301.508" y="661.0" type="line"/>
+      <point x="20.375" y="661.0" type="line"/>
+      <point x="20.375" y="553.418" type="line"/>
+      <point x="101.336" y="553.418" type="line"/>
+    </contour>
+    <contour>
+      <point x="86.264" y="721.044" type="line"/>
+      <point x="190.484" y="721.044" type="line"/>
+      <point x="294.851" y="846.75" type="line"/>
+      <point x="158.629" y="846.75" type="line"/>
+    </contour>
+    <contour>
+      <point x="447.146" y="721.044" type="line"/>
+      <point x="551.82" y="721.044" type="line"/>
+      <point x="666.375" y="846.75" type="line"/>
+      <point x="529.7" y="846.75" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>IJ</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>IJ</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

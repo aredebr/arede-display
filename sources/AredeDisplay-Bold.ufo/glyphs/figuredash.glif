@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="figuredash" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2012"/>
+  <outline>
+    <contour>
+      <point x="49.038" y="195.075" type="line"/>
+      <point x="535.962" y="195.075" type="line"/>
+      <point x="535.962" y="314.376" type="line"/>
+      <point x="49.038" y="314.376" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

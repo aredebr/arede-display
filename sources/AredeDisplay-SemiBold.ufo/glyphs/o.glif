@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="o" format="2">
+  <advance width="591.0"/>
+  <unicode hex="006F"/>
+  <anchor x="295.7" y="0.0" name="bottom"/>
+  <anchor x="388.4" y="494.1" name="horn"/>
+  <anchor x="307.6" y="0.0" name="ogonek"/>
+  <anchor x="295.7" y="494.1" name="top"/>
+  <outline>
+    <contour>
+      <point x="164.043" y="5.442462858606404" type="curve" smooth="yes"/>
+      <point x="186.553" y="-1.74"/>
+      <point x="209.924" y="0.0"/>
+      <point x="234.21" y="0.0" type="curve" smooth="yes"/>
+      <point x="295.727" y="0.0" type="line"/>
+      <point x="357.245" y="0.0" type="line" smooth="yes"/>
+      <point x="381.53" y="0.0"/>
+      <point x="404.901" y="-1.74"/>
+      <point x="427.411" y="5.442462858606404" type="curve" smooth="yes"/>
+      <point x="509.47" y="31.626403121584357"/>
+      <point x="553.849" y="101.424"/>
+      <point x="553.849" y="186.96336364746094" type="curve" smooth="yes"/>
+      <point x="553.849" y="313.82232666015625" type="line" smooth="yes"/>
+      <point x="553.849" y="339.4"/>
+      <point x="546.597" y="363.15783028346976"/>
+      <point x="537.236" y="386.7576520543031" type="curve" smooth="yes"/>
+      <point x="509.206" y="457.3725562790299"/>
+      <point x="433.845" y="494.125"/>
+      <point x="359.09" y="494.125" type="curve"/>
+      <point x="295.727" y="494.125" type="line"/>
+      <point x="232.364" y="494.125" type="line"/>
+      <point x="157.609" y="494.125"/>
+      <point x="82.248" y="457.3725562790299"/>
+      <point x="54.218" y="386.7576520543031" type="curve" smooth="yes"/>
+      <point x="44.857" y="363.15783028346976"/>
+      <point x="37.605" y="339.4"/>
+      <point x="37.605" y="313.8223246789616" type="curve" smooth="yes"/>
+      <point x="37.605" y="186.96336364746094" type="line" smooth="yes"/>
+      <point x="37.605" y="101.424"/>
+      <point x="81.984" y="31.626403121584357"/>
+    </contour>
+    <contour>
+      <point x="250.4" y="401.807" type="curve" smooth="yes"/>
+      <point x="295.727" y="401.807" type="line"/>
+      <point x="341.054" y="401.81407928466797" type="line" smooth="yes"/>
+      <point x="374.348" y="401.819"/>
+      <point x="405.736" y="383.9362185553277"/>
+      <point x="423.061" y="355.3527478893441" type="curve" smooth="yes"/>
+      <point x="436.693" y="332.86039390027304"/>
+      <point x="438.618" y="306.334"/>
+      <point x="438.618" y="280.54524993896484" type="curve" smooth="yes"/>
+      <point x="438.618" y="193.5027618408203" type="line" smooth="yes"/>
+      <point x="438.618" y="173.726"/>
+      <point x="432.184" y="152.73702115095614"/>
+      <point x="421.584" y="135.83480049180292" type="curve" smooth="yes"/>
+      <point x="406.58" y="111.89218287739035"/>
+      <point x="379.816" y="96.3083916734971"/>
+      <point x="351.338" y="93.32874366974009" type="curve" smooth="yes"/>
+      <point x="332.766" y="91.38568007181334"/>
+      <point x="314.353" y="90.61549968233162"/>
+      <point x="295.727" y="90.79820251464844" type="curve" smooth="yes"/>
+      <point x="277.102" y="90.981"/>
+      <point x="258.688" y="91.38568007181334"/>
+      <point x="240.116" y="93.32874366974009" type="curve" smooth="yes"/>
+      <point x="211.638" y="96.3083916734971"/>
+      <point x="184.874" y="111.89218287739035"/>
+      <point x="169.87" y="135.83480049180292" type="curve" smooth="yes"/>
+      <point x="159.27" y="152.73702115095614"/>
+      <point x="152.836" y="173.726"/>
+      <point x="152.836" y="193.5027618408203" type="curve" smooth="yes"/>
+      <point x="152.836" y="280.5452470423494" type="line" smooth="yes"/>
+      <point x="152.836" y="306.334"/>
+      <point x="154.761" y="332.86039390027304"/>
+      <point x="168.394" y="355.3527478893441" type="curve" smooth="yes"/>
+      <point x="185.718" y="383.9362185553277"/>
+      <point x="217.107" y="401.807"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:06:05</string>
+    </dict>
+  </lib>
+</glyph>

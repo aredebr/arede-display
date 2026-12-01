@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hcircumflex" format="2">
+  <advance width="580.75"/>
+  <unicode hex="0125"/>
+  <anchor x="292.188" y="0.0" name="bottom"/>
+  <anchor x="59.132" y="495.975" name="strokeA"/>
+  <anchor x="115.105" y="661.0" name="top"/>
+  <anchor x="333.0" y="768.0" name="side"/>
+  <outline>
+    <component base="h"/>
+    <component base="circumflexcomb.case" xOffset="-116.932"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

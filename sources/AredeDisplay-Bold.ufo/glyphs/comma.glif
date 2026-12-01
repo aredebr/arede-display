@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="comma" format="2">
+  <advance width="264.484"/>
+  <unicode hex="002C"/>
+  <note>
+comma
+</note>
+  <outline>
+    <contour>
+      <point x="61.957" y="-149.833" type="line"/>
+      <point x="113.151" y="-149.833" type="line" smooth="yes"/>
+      <point x="189.253" y="-149.833"/>
+      <point x="228.532" y="-110.554"/>
+      <point x="228.532" y="-34.543" type="curve" smooth="yes"/>
+      <point x="228.532" y="83.382" type="line" smooth="yes"/>
+      <point x="228.532" y="142.667"/>
+      <point x="188.253" y="180.764"/>
+      <point x="132.242" y="180.764" type="curve" smooth="yes"/>
+      <point x="76.231" y="180.764"/>
+      <point x="35.952" y="142.484"/>
+      <point x="35.952" y="87.565" type="curve" smooth="yes"/>
+      <point x="35.952" y="37.011"/>
+      <point x="76.231" y="-0.177"/>
+      <point x="132.242" y="-0.177" type="curve" smooth="yes"/>
+      <point x="149.608" y="-0.177" type="line"/>
+      <point x="149.608" y="-32.177" type="line" smooth="yes"/>
+      <point x="149.608" y="-65.091"/>
+      <point x="135.242" y="-79.457"/>
+      <point x="102.328" y="-79.457" type="curve" smooth="yes"/>
+      <point x="61.957" y="-79.457" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>period</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>period</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/09/27 11:00:10</string>
+    </dict>
+  </lib>
+</glyph>

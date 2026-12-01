@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftRightArrow" format="2">
+  <advance width="765.0"/>
+  <unicode hex="2194"/>
+  <note>
+arrowboth
+</note>
+  <outline>
+    <contour>
+      <point x="508.438" y="-11.5625" type="line"/>
+      <point x="738.5" y="218.5" type="line"/>
+      <point x="738.5" y="292.625" type="line"/>
+      <point x="508.438" y="522.6875" type="line"/>
+      <point x="436.125" y="450.375" type="line"/>
+      <point x="546.5" y="340.0" type="line"/>
+      <point x="585.625" y="315.5625" type="line"/>
+      <point x="580.188" y="299.875" type="line"/>
+      <point x="534.062" y="307.125" type="line"/>
+      <point x="382.5" y="307.125" type="line"/>
+      <point x="382.5" y="204.0" type="line"/>
+      <point x="534.062" y="204.0" type="line"/>
+      <point x="580.188" y="211.25" type="line"/>
+      <point x="585.625" y="195.5625" type="line"/>
+      <point x="546.5" y="171.125" type="line"/>
+      <point x="436.125" y="60.75" type="line"/>
+    </contour>
+    <contour>
+      <point x="256.562" y="-11.5625" type="line"/>
+      <point x="328.875" y="60.75" type="line"/>
+      <point x="218.5" y="171.125" type="line"/>
+      <point x="179.375" y="195.5625" type="line"/>
+      <point x="184.812" y="211.25" type="line"/>
+      <point x="230.938" y="204.0" type="line"/>
+      <point x="382.5" y="204.0" type="line"/>
+      <point x="382.5" y="307.125" type="line"/>
+      <point x="230.938" y="307.125" type="line"/>
+      <point x="184.812" y="299.875" type="line"/>
+      <point x="179.375" y="315.5625" type="line"/>
+      <point x="218.5" y="340.0" type="line"/>
+      <point x="328.875" y="450.375" type="line"/>
+      <point x="256.562" y="522.6875" type="line"/>
+      <point x="26.5" y="292.625" type="line"/>
+      <point x="26.5" y="218.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

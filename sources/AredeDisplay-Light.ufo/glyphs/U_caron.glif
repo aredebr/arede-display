@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ucaron" format="2">
+  <advance width="629.0"/>
+  <unicode hex="01D3"/>
+  <anchor x="314.9" y="3.344" name="bottom"/>
+  <anchor x="595.006" y="657.656" name="horn"/>
+  <anchor x="401.88" y="3.344" name="ogonek"/>
+  <anchor x="314.51" y="657.656" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="caroncomb.case" xOffset="87.51" yOffset="-3.344"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

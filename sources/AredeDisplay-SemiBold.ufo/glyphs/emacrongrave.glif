@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="emacrongrave" format="2">
+  <advance width="590.5"/>
+  <unicode hex="1E15"/>
+  <anchor x="302.6" y="0.0" name="bottom"/>
+  <anchor x="376.9" y="0.0" name="ogonek"/>
+  <anchor x="299.6" y="494.1" name="top"/>
+  <outline>
+    <component base="e"/>
+    <component base="macroncomb" xOffset="94.5"/>
+    <component base="gravecomb" xOffset="122.592" yOffset="195.508"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

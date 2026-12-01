@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalnot" format="2">
+  <advance width="585.0"/>
+  <unicode hex="00AC"/>
+  <note>
+logicalnot
+</note>
+  <outline>
+    <contour>
+      <point x="385.382" y="155.145" type="line"/>
+      <point x="502.683" y="155.145" type="line"/>
+      <point x="502.683" y="409.651" type="line"/>
+      <point x="82.317" y="409.651" type="line"/>
+      <point x="82.317" y="290.349" type="line"/>
+      <point x="385.382" y="290.349" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

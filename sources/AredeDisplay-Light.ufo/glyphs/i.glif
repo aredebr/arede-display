@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i" format="2">
+  <advance width="201.0"/>
+  <unicode hex="0069"/>
+  <anchor x="100.425" y="0.0" name="bottom"/>
+  <anchor x="100.425" y="0.0" name="ogonek"/>
+  <anchor x="100.425" y="677.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="70.125" y="0.0" type="line"/>
+      <point x="130.323" y="0.0" type="line"/>
+      <point x="130.323" y="486.0" type="line"/>
+      <point x="70.125" y="486.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="84.396" y="532.013" type="curve" smooth="yes"/>
+      <point x="116.052" y="532.013" type="line" smooth="yes"/>
+      <point x="134.977" y="532.013"/>
+      <point x="150.461" y="547.497"/>
+      <point x="150.461" y="566.422" type="curve" smooth="yes"/>
+      <point x="150.461" y="598.078" type="line" smooth="yes"/>
+      <point x="150.461" y="617.003"/>
+      <point x="134.977" y="632.487"/>
+      <point x="116.052" y="632.487" type="curve" smooth="yes"/>
+      <point x="84.396" y="632.487" type="line" smooth="yes"/>
+      <point x="65.471" y="632.487"/>
+      <point x="49.987" y="617.003"/>
+      <point x="49.987" y="598.078" type="curve" smooth="yes"/>
+      <point x="49.987" y="566.422" type="line" smooth="yes"/>
+      <point x="49.987" y="547.497"/>
+      <point x="65.471" y="532.013"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:05:50</string>
+    </dict>
+  </lib>
+</glyph>

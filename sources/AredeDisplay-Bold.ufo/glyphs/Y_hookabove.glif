@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yhookabove" format="2">
+  <advance width="589.0"/>
+  <unicode hex="1EF6"/>
+  <anchor x="294.5" y="-2.724" name="bottom"/>
+  <anchor x="294.5" y="663.724" name="top"/>
+  <outline>
+    <component base="Y"/>
+    <component base="hookabovecomb.case" xOffset="144.5" yOffset="-7.276"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>hookabovecomb.case</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

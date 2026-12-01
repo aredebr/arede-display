@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccedilla" format="2">
+  <advance width="588.0"/>
+  <unicode hex="00E7"/>
+  <anchor x="303.829" y="0.0" name="bottom"/>
+  <anchor x="303.829" y="485.973" name="top"/>
+  <outline>
+    <component base="c"/>
+    <component base="cedillacomb" xOffset="146.804"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

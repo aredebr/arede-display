@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tcedilla" format="2">
+  <advance width="422.125"/>
+  <unicode hex="0163"/>
+  <anchor x="219.938" y="0.0" name="bottom"/>
+  <anchor x="258.75" y="757.938" name="sidecaron"/>
+  <anchor x="196.062" y="645.5" name="top"/>
+  <outline>
+    <component base="t"/>
+    <component base="cedillacomb" xOffset="64.562"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

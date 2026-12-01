@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign" format="2">
+  <advance width="590.001"/>
+  <unicode hex="0023"/>
+  <note>
+numbersign.cap
+</note>
+  <outline>
+    <contour>
+      <point x="160.5" y="0.0" type="line"/>
+      <point x="216.5" y="0.0" type="line"/>
+      <point x="216.5" y="199.673" type="line"/>
+      <point x="372.5" y="199.673" type="line"/>
+      <point x="372.5" y="0.0" type="line"/>
+      <point x="428.5" y="0.0" type="line"/>
+      <point x="428.5" y="199.673" type="line"/>
+      <point x="563.501" y="199.673" type="line"/>
+      <point x="563.501" y="251.583" type="line"/>
+      <point x="428.5" y="251.583" type="line"/>
+      <point x="428.5" y="409.417" type="line"/>
+      <point x="563.501" y="409.417" type="line"/>
+      <point x="563.501" y="461.327" type="line"/>
+      <point x="428.5" y="461.327" type="line"/>
+      <point x="428.5" y="661.0" type="line"/>
+      <point x="372.5" y="661.0" type="line"/>
+      <point x="372.5" y="461.327" type="line"/>
+      <point x="216.5" y="461.327" type="line"/>
+      <point x="216.5" y="661.0" type="line"/>
+      <point x="160.5" y="661.0" type="line"/>
+      <point x="160.5" y="461.327" type="line"/>
+      <point x="26.5" y="461.327" type="line"/>
+      <point x="26.5" y="409.417" type="line"/>
+      <point x="160.5" y="409.417" type="line"/>
+      <point x="160.5" y="251.583" type="line"/>
+      <point x="26.5" y="251.583" type="line"/>
+      <point x="26.5" y="199.673" type="line"/>
+      <point x="160.5" y="199.673" type="line"/>
+    </contour>
+    <contour>
+      <point x="216.5" y="251.583" type="line"/>
+      <point x="216.5" y="409.417" type="line"/>
+      <point x="372.5" y="409.417" type="line"/>
+      <point x="372.5" y="251.583" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

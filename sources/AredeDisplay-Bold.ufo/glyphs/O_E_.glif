@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="OE" format="2">
+  <advance width="800.725"/>
+  <unicode hex="0152"/>
+  <note>
+OE
+</note>
+  <outline>
+    <contour>
+      <point x="371.769" y="0.0" type="line"/>
+      <point x="788.238" y="0.0" type="line"/>
+      <point x="788.238" y="124.874" type="line"/>
+      <point x="507.801" y="124.874" type="line"/>
+      <point x="507.801" y="271.075" type="line"/>
+      <point x="754.055" y="271.075" type="line"/>
+      <point x="754.055" y="395.951" type="line"/>
+      <point x="507.801" y="395.951" type="line"/>
+      <point x="507.801" y="536.126" type="line"/>
+      <point x="782.055" y="536.126" type="line"/>
+      <point x="782.055" y="661.0" type="line"/>
+      <point x="371.769" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="371.769" y="0.0" type="curve"/>
+      <point x="371.769" y="116.769" type="line"/>
+      <point x="223.698" y="116.769"/>
+      <point x="169.436" y="184.836"/>
+      <point x="169.436" y="295.368" type="curve" smooth="yes"/>
+      <point x="169.436" y="365.632" type="line" smooth="yes"/>
+      <point x="169.436" y="476.267"/>
+      <point x="223.607" y="544.231"/>
+      <point x="371.769" y="544.231" type="curve"/>
+      <point x="371.769" y="661.0" type="line"/>
+      <point x="156.258" y="661.0"/>
+      <point x="31.22" y="555.024"/>
+      <point x="31.22" y="360.124" type="curve" smooth="yes"/>
+      <point x="31.22" y="300.876" type="line" smooth="yes"/>
+      <point x="31.22" y="105.976"/>
+      <point x="156.258" y="0.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>E</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="naira" format="2">
+  <advance width="693.999"/>
+  <unicode hex="20A6"/>
+  <outline>
+    <contour>
+      <point x="102.5" y="0.0" type="line"/>
+      <point x="166.5" y="0.0" type="line"/>
+      <point x="166.5" y="622.965" type="line"/>
+      <point x="178.156" y="622.965" type="line"/>
+      <point x="466.157" y="0.0" type="line"/>
+      <point x="591.501" y="0.0" type="line"/>
+      <point x="591.501" y="661.0" type="line"/>
+      <point x="527.499" y="661.0" type="line"/>
+      <point x="527.499" y="39.024" type="line"/>
+      <point x="515.843" y="39.024" type="line"/>
+      <point x="227.843" y="661.0" type="line"/>
+      <point x="102.5" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="15.499" y="256.848" type="line"/>
+      <point x="678.5" y="256.848" type="line"/>
+      <point x="678.5" y="309.072" type="line"/>
+      <point x="15.499" y="309.072" type="line"/>
+    </contour>
+    <contour>
+      <point x="15.499" y="359.306" type="line"/>
+      <point x="678.5" y="359.306" type="line"/>
+      <point x="678.5" y="411.531" type="line"/>
+      <point x="15.499" y="411.531" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

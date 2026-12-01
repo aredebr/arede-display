@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ogonekcomb" format="2">
+  <unicode hex="0328"/>
+  <anchor x="101.909" y="0.0" name="_ogonek"/>
+  <outline>
+    <contour>
+      <point x="117.086" y="-170.731" type="curve" smooth="yes"/>
+      <point x="200.011" y="-170.731" type="line"/>
+      <point x="200.011" y="-83.806" type="line"/>
+      <point x="153.554" y="-83.806" type="line" smooth="yes"/>
+      <point x="138.462" y="-83.806"/>
+      <point x="130.462" y="-76.806"/>
+      <point x="130.462" y="-61.532" type="curve" smooth="yes"/>
+      <point x="130.462" y="-52.532"/>
+      <point x="132.673" y="-42.116"/>
+      <point x="134.462" y="-32.258" type="curve" smooth="yes"/>
+      <point x="144.097" y="20.823" type="line"/>
+      <point x="60.263" y="20.823" type="line"/>
+      <point x="47.172" y="-35.634" type="line" smooth="yes"/>
+      <point x="42.296" y="-56.663"/>
+      <point x="38.172" y="-81.183"/>
+      <point x="38.172" y="-101.274" type="curve" smooth="yes"/>
+      <point x="38.172" y="-143.274"/>
+      <point x="70.812" y="-170.731"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>236</integer>
+    </dict>
+  </lib>
+</glyph>

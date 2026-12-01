@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="at" format="2">
+  <advance width="982.188"/>
+  <unicode hex="0040"/>
+  <note>
+at
+</note>
+  <outline>
+    <contour>
+      <point x="508.562" y="-200.0" type="curve" smooth="yes"/>
+      <point x="720.438" y="-200.0" type="line"/>
+      <point x="720.438" y="-97.679" type="line"/>
+      <point x="515.437" y="-97.679" type="line" smooth="yes"/>
+      <point x="295.677" y="-97.679"/>
+      <point x="163.5" y="27.268"/>
+      <point x="163.5" y="235.555" type="curve" smooth="yes"/>
+      <point x="163.5" y="250.522" type="line" smooth="yes"/>
+      <point x="163.5" y="458.828"/>
+      <point x="291.422" y="569.32"/>
+      <point x="498.687" y="569.32" type="curve" smooth="yes"/>
+      <point x="513.437" y="569.32" type="line" smooth="yes"/>
+      <point x="718.428" y="569.32"/>
+      <point x="822.687" y="459.226"/>
+      <point x="822.687" y="276.012" type="curve" smooth="yes"/>
+      <point x="822.687" y="219.36" type="line" smooth="yes"/>
+      <point x="822.687" y="137.33"/>
+      <point x="803.839" y="100.45"/>
+      <point x="754.375" y="100.45" type="curve" smooth="yes"/>
+      <point x="748.312" y="100.45" type="line" smooth="yes"/>
+      <point x="725.629" y="100.45"/>
+      <point x="718.813" y="108.509"/>
+      <point x="718.813" y="127.222" type="curve" smooth="yes"/>
+      <point x="718.813" y="468.506" type="line"/>
+      <point x="608.812" y="468.506" type="line"/>
+      <point x="608.812" y="411.301" type="line"/>
+      <point x="590.979" y="411.301" type="line"/>
+      <point x="570.21" y="444.848"/>
+      <point x="538.265" y="477.073"/>
+      <point x="460.938" y="477.073" type="curve" smooth="yes"/>
+      <point x="344.306" y="477.073"/>
+      <point x="265.312" y="375.826"/>
+      <point x="265.312" y="242.687" type="curve" smooth="yes"/>
+      <point x="265.312" y="227.37" type="line" smooth="yes"/>
+      <point x="265.312" y="95.922"/>
+      <point x="345.932" y="-7.016"/>
+      <point x="469.25" y="-7.016" type="curve" smooth="yes"/>
+      <point x="546.139" y="-7.016"/>
+      <point x="581.716" y="29.149"/>
+      <point x="598.788" y="68.753" type="curve"/>
+      <point x="616.5" y="68.753" type="line"/>
+      <point x="616.5" y="64.953" type="line" smooth="yes"/>
+      <point x="616.5" y="25.608"/>
+      <point x="649.917" y="0.0"/>
+      <point x="709.75" y="0.0" type="curve" smooth="yes"/>
+      <point x="761.187" y="0.0" type="line" smooth="yes"/>
+      <point x="874.82" y="0.0"/>
+      <point x="934.688" y="78.354"/>
+      <point x="934.688" y="218.308" type="curve" smooth="yes"/>
+      <point x="934.688" y="277.883" type="line" smooth="yes"/>
+      <point x="934.688" y="516.052"/>
+      <point x="765.969" y="671.64"/>
+      <point x="516.687" y="671.64" type="curve" smooth="yes"/>
+      <point x="495.062" y="671.64" type="line" smooth="yes"/>
+      <point x="223.966" y="671.64"/>
+      <point x="51.5" y="514.192"/>
+      <point x="51.5" y="253.913" type="curve" smooth="yes"/>
+      <point x="51.5" y="232.164" type="line" smooth="yes"/>
+      <point x="51.5" y="-41.048"/>
+      <point x="228.213" y="-200.0"/>
+    </contour>
+    <contour>
+      <point x="492.25" y="90.92" type="curve" smooth="yes"/>
+      <point x="421.191" y="90.92"/>
+      <point x="377.313" y="143.913"/>
+      <point x="377.313" y="229.416" type="curve" smooth="yes"/>
+      <point x="377.313" y="240.641" type="line" smooth="yes"/>
+      <point x="377.313" y="326.144"/>
+      <point x="421.191" y="379.137"/>
+      <point x="492.25" y="379.137" type="curve" smooth="yes"/>
+      <point x="563.308" y="379.137"/>
+      <point x="608.812" y="326.617"/>
+      <point x="608.812" y="240.466" type="curve" smooth="yes"/>
+      <point x="608.812" y="229.592" type="line" smooth="yes"/>
+      <point x="608.812" y="143.441"/>
+      <point x="563.308" y="90.92"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:21:19</string>
+    </dict>
+  </lib>
+</glyph>

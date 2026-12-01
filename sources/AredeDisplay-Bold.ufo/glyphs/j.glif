@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j" format="2">
+  <advance width="235.742"/>
+  <unicode hex="006A"/>
+  <anchor x="114.688" y="639.375" name="top"/>
+  <outline>
+    <contour>
+      <point x="93.433" y="514.533" type="curve"/>
+      <point x="144.356" y="514.533" type="line"/>
+      <point x="174.8" y="514.533"/>
+      <point x="199.708" y="539.441"/>
+      <point x="199.708" y="569.885" type="curve"/>
+      <point x="199.708" y="620.809" type="line"/>
+      <point x="199.708" y="651.252"/>
+      <point x="174.8" y="676.16"/>
+      <point x="144.356" y="676.16" type="curve"/>
+      <point x="93.433" y="676.16" type="line"/>
+      <point x="62.989" y="676.16"/>
+      <point x="38.079" y="651.252"/>
+      <point x="38.079" y="620.809" type="curve"/>
+      <point x="38.079" y="569.885" type="line"/>
+      <point x="38.079" y="539.441"/>
+      <point x="62.989" y="514.533"/>
+    </contour>
+    <component base="jdotless"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:54:53</string>
+    </dict>
+  </lib>
+</glyph>

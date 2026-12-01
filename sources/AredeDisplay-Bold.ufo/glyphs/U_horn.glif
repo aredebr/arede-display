@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhorn" format="2">
+  <advance width="709.0"/>
+  <unicode hex="01AF"/>
+  <anchor x="301.369" y="3.047" name="bottom"/>
+  <anchor x="568.422" y="657.953" name="horn"/>
+  <anchor x="384.296" y="3.047" name="ogonek"/>
+  <anchor x="300.998" y="657.953" name="top"/>
+  <outline>
+    <component base="U" xOffset="-17.5"/>
+    <component base="horncomb" xOffset="500.422" yOffset="161.953"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>U</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>U</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

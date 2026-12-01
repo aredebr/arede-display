@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless" format="2">
+  <advance width="201.0"/>
+  <unicode hex="0131"/>
+  <note>
+dotlessi
+</note>
+  <anchor x="100.5" y="0.0" name="bottom"/>
+  <anchor x="100.5" y="0.0" name="ogonek"/>
+  <anchor x="100.5" y="486.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="70.5" y="0.0" type="line"/>
+      <point x="130.5" y="0.0" type="line"/>
+      <point x="130.5" y="486.0" type="line"/>
+      <point x="70.5" y="486.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>l</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>l</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

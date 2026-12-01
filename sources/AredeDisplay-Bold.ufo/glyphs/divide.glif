@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divide" format="2">
+  <advance width="585.0"/>
+  <unicode hex="00F7"/>
+  <note>
+divide
+</note>
+  <outline>
+    <contour>
+      <point x="83.592" y="290.349" type="line"/>
+      <point x="501.408" y="290.349" type="line"/>
+      <point x="501.408" y="409.651" type="line"/>
+      <point x="83.592" y="409.651" type="line"/>
+    </contour>
+    <contour>
+      <point x="292.5" y="66.968" type="curve" smooth="yes"/>
+      <point x="341.871" y="66.968"/>
+      <point x="381.151" y="107.339"/>
+      <point x="381.151" y="155.618" type="curve" smooth="yes"/>
+      <point x="381.151" y="203.898"/>
+      <point x="341.871" y="244.269"/>
+      <point x="292.5" y="244.269" type="curve" smooth="yes"/>
+      <point x="243.129" y="244.269"/>
+      <point x="203.849" y="203.898"/>
+      <point x="203.849" y="155.618" type="curve" smooth="yes"/>
+      <point x="203.849" y="107.339"/>
+      <point x="243.129" y="66.968"/>
+    </contour>
+    <contour>
+      <point x="292.5" y="455.731" type="curve" smooth="yes"/>
+      <point x="341.871" y="455.731"/>
+      <point x="381.151" y="496.102"/>
+      <point x="381.151" y="544.382" type="curve" smooth="yes"/>
+      <point x="381.151" y="592.661"/>
+      <point x="341.871" y="633.032"/>
+      <point x="292.5" y="633.032" type="curve" smooth="yes"/>
+      <point x="243.129" y="633.032"/>
+      <point x="203.849" y="592.661"/>
+      <point x="203.849" y="544.382" type="curve" smooth="yes"/>
+      <point x="203.849" y="496.102"/>
+      <point x="243.129" y="455.731"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

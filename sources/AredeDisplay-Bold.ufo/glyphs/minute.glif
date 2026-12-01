@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minute" format="2">
+  <advance width="200.839"/>
+  <unicode hex="2032"/>
+  <note>
+uni2032
+</note>
+  <outline>
+    <contour>
+      <point x="34.796" y="389.253" type="line"/>
+      <point x="135.29" y="389.253" type="line"/>
+      <point x="174.887" y="661.0" type="line"/>
+      <point x="34.796" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

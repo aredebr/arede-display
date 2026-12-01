@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.alt" format="2">
+  <anchor x="-19.388" y="657.897" name="_sidecaron"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="487.573" type="line"/>
+      <point x="107.006" y="487.573" type="line"/>
+      <point x="134.0" y="661.0" type="line"/>
+      <point x="69.209" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>194</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2071" format="2">
+  <advance width="163.903"/>
+  <unicode hex="2071"/>
+  <outline>
+    <contour>
+      <point x="32.941" y="327.397" type="line"/>
+      <point x="130.962" y="327.397" type="line"/>
+      <point x="130.962" y="661.0" type="line"/>
+      <point x="32.941" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="81.952" y="706.855" type="curve" smooth="yes"/>
+      <point x="117.993" y="706.855"/>
+      <point x="147.78" y="733.91"/>
+      <point x="147.78" y="770.025" type="curve" smooth="yes"/>
+      <point x="147.78" y="806.138"/>
+      <point x="117.993" y="833.194"/>
+      <point x="81.952" y="833.194" type="curve" smooth="yes"/>
+      <point x="45.91" y="833.194"/>
+      <point x="16.124" y="806.138"/>
+      <point x="16.124" y="770.025" type="curve" smooth="yes"/>
+      <point x="16.124" y="733.91"/>
+      <point x="45.91" y="706.855"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

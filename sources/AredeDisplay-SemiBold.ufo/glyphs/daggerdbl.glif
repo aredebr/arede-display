@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="daggerdbl" format="2">
+  <advance width="535.0"/>
+  <unicode hex="2021"/>
+  <note>
+daggerdbl.cap
+</note>
+  <outline>
+    <contour>
+      <point x="210.5" y="0.0" type="line"/>
+      <point x="324.5" y="0.0" type="line"/>
+      <point x="324.5" y="171.533" type="line"/>
+      <point x="487.125" y="171.533" type="line"/>
+      <point x="487.125" y="266.604" type="line"/>
+      <point x="324.5" y="266.604" type="line"/>
+      <point x="324.5" y="396.267" type="line"/>
+      <point x="487.125" y="396.267" type="line"/>
+      <point x="487.125" y="491.338" type="line"/>
+      <point x="324.5" y="491.338" type="line"/>
+      <point x="324.5" y="661.0" type="line"/>
+      <point x="210.5" y="661.0" type="line"/>
+      <point x="210.5" y="491.338" type="line"/>
+      <point x="47.875" y="491.338" type="line"/>
+      <point x="47.875" y="396.267" type="line"/>
+      <point x="210.5" y="396.267" type="line"/>
+      <point x="210.5" y="266.604" type="line"/>
+      <point x="47.875" y="266.604" type="line"/>
+      <point x="47.875" y="171.533" type="line"/>
+      <point x="210.5" y="171.533" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>dagger</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>dagger</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

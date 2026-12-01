@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftanglebracket-math.case" format="2">
+  <advance width="306.0"/>
+  <outline>
+    <contour>
+      <point x="240.626" y="-42.0" type="line"/>
+      <point x="307.5" y="-42.0" type="line"/>
+      <point x="72.637" y="326.362" type="line"/>
+      <point x="72.637" y="332.79" type="line"/>
+      <point x="307.424" y="701.0" type="line"/>
+      <point x="240.618" y="701.0" type="line"/>
+      <point x="22.5" y="360.015" type="line"/>
+      <point x="22.5" y="299.09" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>braceleft</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>braceleft</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.layer.rightMetricsKey</key>
+      <string>=braceleft-4</string>
+    </dict>
+  </lib>
+</glyph>

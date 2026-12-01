@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tbar" format="2">
+  <advance width="553.0"/>
+  <unicode hex="0166"/>
+  <note>
+Tbar
+</note>
+  <anchor x="276.762" y="3.344" name="bottom"/>
+  <anchor x="276.554" y="450.115" name="strokeC"/>
+  <anchor x="276.554" y="657.656" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="strokemidcomb" xOffset="73.054" yOffset="-35.885"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>T</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>T</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

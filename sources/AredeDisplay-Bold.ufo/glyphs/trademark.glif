@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="trademark" format="2">
+  <advance width="515.172"/>
+  <unicode hex="2122"/>
+  <note>
+trademark
+</note>
+  <outline>
+    <contour>
+      <point x="233.586" y="447.131" type="line"/>
+      <point x="275.952" y="447.131" type="line"/>
+      <point x="275.952" y="618.833" type="line"/>
+      <point x="286.928" y="618.833" type="line"/>
+      <point x="327.74" y="447.131" type="line"/>
+      <point x="393.249" y="447.131" type="line"/>
+      <point x="434.061" y="618.833" type="line"/>
+      <point x="445.038" y="618.833" type="line"/>
+      <point x="445.038" y="447.131" type="line"/>
+      <point x="487.403" y="447.131" type="line"/>
+      <point x="487.403" y="661.0" type="line"/>
+      <point x="407.191" y="661.0" type="line"/>
+      <point x="366.288" y="489.193" type="line"/>
+      <point x="354.702" y="489.193" type="line"/>
+      <point x="313.798" y="661.0" type="line"/>
+      <point x="233.586" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="87.403" y="447.131" type="line"/>
+      <point x="129.769" y="447.131" type="line"/>
+      <point x="129.769" y="618.833" type="line"/>
+      <point x="203.586" y="618.833" type="line"/>
+      <point x="203.586" y="661.0" type="line"/>
+      <point x="13.586" y="661.0" type="line"/>
+      <point x="13.586" y="618.833" type="line"/>
+      <point x="87.403" y="618.833" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

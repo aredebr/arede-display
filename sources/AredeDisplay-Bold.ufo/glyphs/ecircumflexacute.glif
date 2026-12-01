@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ecircumflexacute" format="2">
+  <advance width="589.0"/>
+  <unicode hex="1EBF"/>
+  <anchor x="301.729" y="0.0" name="bottom"/>
+  <anchor x="374.718" y="0.0" name="ogonek"/>
+  <anchor x="298.782" y="495.975" name="top"/>
+  <anchor x="494.0" y="612.0" name="side"/>
+  <outline>
+    <component base="e"/>
+    <component base="circumflexcomb" xOffset="66.782" yOffset="28.808"/>
+    <component base="acutecomb_side" xOffset="397.35" yOffset="137.413"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.0.0 — 2026-11-30
+
+Arede Display becomes a family. Design by Marcel Arêde and Marcio Arêde.
+
+- Five weights on a variable axis — Light 300, Regular 400, Medium 500, SemiBold 600, Bold 700 — with stems in equal steps (60, 78, 96, 114, 132). The 1.0 style becomes SemiBold, the weight of the wordmark; its lowercase drawing is kept and "arede" sets exactly as in the logo.
+- Capitals redrawn on the Arede ruler and set at the height of the l (661): Q and R with a diagonal leg, S with two bowls, A K M N V W X Y Z reweighted, serifed I with short serifs. Accents, punctuation, symbols and case forms follow the new cap height.
+- l with a short foot, taken from the foot of the t.
+- New figures: plain narrow zero, diagonal 2 and 4, flat-topped 3, 5 with a slanted stem, 6 and 9 from the shoulder of the r, 8 with a smaller top bowl; one diagonal weight and optical spacing. Proportional figures only; fractions, superiors and inferiors redrawn from them.
+- Tighter spacing (every pair 35 units closer), B and D with more room on the stem side, round letters balanced against n, m and r; kerning revised for the new shapes, with a minimum gap between diagonals.
+- Outlines cleaned: corner curves leave the straight in line, the lowercase rounds sit exactly on the baseline and x-height, near-straight stems made straight, duplicate points removed.
+- Removed the stylistic sets ss01–ss05 and the tabular, old-style and slashed-zero figure variants; ss06 (alternate n) stays.
+- Built with gftools; passes the fontbakery Google Fonts profile with no failures. The gasp and STAT tables are added.
+- License: the Reserved Font Name is removed, as Google Fonts requires.
+
 ## 1.0.0 — 2026-09-27
 
 First public release. Design by Marcel Arêde and Marcio Arêde.

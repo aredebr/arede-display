@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Otildedieresis" format="2">
+  <advance width="641.0"/>
+  <unicode hex="1E4E"/>
+  <anchor x="320.493" y="3.047" name="bottom"/>
+  <anchor x="429.596" y="657.953" name="horn"/>
+  <anchor x="334.712" y="3.047" name="ogonek"/>
+  <anchor x="320.493" y="657.953" name="top"/>
+  <outline>
+    <component base="O"/>
+    <component base="tildecomb.case" xOffset="99.493" yOffset="-3.047"/>
+    <component base="dieresiscomb.case" xOffset="88.493" yOffset="160.953"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

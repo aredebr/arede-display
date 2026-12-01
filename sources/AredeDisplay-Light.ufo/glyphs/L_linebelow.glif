@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Llinebelow" format="2">
+  <advance width="512.0"/>
+  <unicode hex="1E3A"/>
+  <anchor x="284.541" y="3.344" name="bottom"/>
+  <anchor x="168.117" y="657.656" name="caron"/>
+  <anchor x="168.325" y="657.656" name="sidecaron"/>
+  <anchor x="102.045" y="657.656" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="macronbelowcomb" xOffset="74.541" yOffset="3.344"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

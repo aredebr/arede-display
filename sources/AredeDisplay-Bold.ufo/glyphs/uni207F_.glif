@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni207F" format="2">
+  <advance width="411.0"/>
+  <unicode hex="207F"/>
+  <note>
+n
+</note>
+  <outline>
+    <contour>
+      <point x="31.403" y="327.397" type="line"/>
+      <point x="129.425" y="327.397" type="line"/>
+      <point x="129.425" y="494.41" type="line" smooth="yes"/>
+      <point x="129.425" y="550.875"/>
+      <point x="158.607" y="585.589"/>
+      <point x="213.5" y="585.589" type="curve" smooth="yes"/>
+      <point x="260.457" y="585.589"/>
+      <point x="285.575" y="563.506"/>
+      <point x="285.575" y="517.274" type="curve" smooth="yes"/>
+      <point x="285.575" y="327.397" type="line"/>
+      <point x="383.597" y="327.397" type="line"/>
+      <point x="383.597" y="525.067" type="line" smooth="yes"/>
+      <point x="383.597" y="608.15"/>
+      <point x="330.71" y="668.483"/>
+      <point x="244.237" y="668.483" type="curve" smooth="yes"/>
+      <point x="184.56" y="668.483"/>
+      <point x="153.782" y="640.27"/>
+      <point x="142.54" y="618.799" type="curve"/>
+      <point x="127.425" y="618.799" type="line"/>
+      <point x="127.425" y="661.0" type="line"/>
+      <point x="31.403" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

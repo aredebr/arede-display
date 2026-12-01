@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="horncomb_o" format="2">
+  <anchor x="9.0" y="486.0" name="_horn"/>
+  <outline>
+    <contour>
+      <point x="81.0" y="400.0" type="line"/>
+      <point x="162.0" y="400.0"/>
+      <point x="201.0" y="433.0"/>
+      <point x="201.0" y="530.0" type="curve" smooth="yes"/>
+      <point x="201.0" y="566.0" type="line"/>
+      <point x="145.0" y="566.0" type="line"/>
+      <point x="145.0" y="532.0" type="line" smooth="yes"/>
+      <point x="145.0" y="461.0"/>
+      <point x="117.0" y="443.0"/>
+      <point x="60.0" y="443.0" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/09/27 09:03:33</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>261</integer>
+    </dict>
+  </lib>
+</glyph>

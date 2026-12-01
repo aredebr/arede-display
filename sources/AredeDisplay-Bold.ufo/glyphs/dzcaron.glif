@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dzcaron" format="2">
+  <advance width="607.5"/>
+  <unicode hex="01C6"/>
+  <anchor x="309.49" y="0.0" name="bottom"/>
+  <anchor x="548.693" y="661.005" name="sidecaron"/>
+  <anchor x="548.693" y="495.975" name="strokeB"/>
+  <anchor x="898.0" y="666.0" name="top"/>
+  <outline>
+    <component base="d"/>
+    <component base="zcaron" xOffset="638.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

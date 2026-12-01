@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="scarondotaccent" format="2">
+  <advance width="489.75"/>
+  <unicode hex="1E67"/>
+  <anchor x="249.188" y="0.0" name="bottom"/>
+  <anchor x="243.5" y="494.125" name="top"/>
+  <outline>
+    <component base="s"/>
+    <component base="caroncomb" xOffset="13.0" yOffset="28.808"/>
+    <component base="dotaccentcomb" xOffset="124.188" yOffset="185.023"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

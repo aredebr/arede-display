@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oacute" format="2">
+  <advance width="631.0"/>
+  <unicode hex="00D3"/>
+  <anchor x="315.526" y="3.344" name="bottom"/>
+  <anchor x="431.085" y="657.656" name="horn"/>
+  <anchor x="330.586" y="3.344" name="ogonek"/>
+  <anchor x="315.526" y="657.656" name="top"/>
+  <outline>
+    <component base="O"/>
+    <component base="acutecomb.case" xOffset="208.526" yOffset="-3.344"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="umacrondieresis" format="2">
+  <advance width="580.0"/>
+  <unicode hex="1E7B"/>
+  <anchor x="285.1" y="0.0" name="bottom"/>
+  <anchor x="524.5" y="494.1" name="horn"/>
+  <anchor x="468.5" y="0.0" name="ogonek"/>
+  <anchor x="288.0" y="494.1" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="macroncomb" xOffset="82.9"/>
+    <component base="dieresiscomb" xOffset="68.3" yOffset="195.508"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

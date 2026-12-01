@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevebelowcomb" format="2">
+  <unicode hex="032E"/>
+  <anchor x="206.64" y="0.0" name="_bottom"/>
+  <outline>
+    <contour>
+      <point x="206.64" y="-214.548" type="curve" smooth="yes"/>
+      <point x="313.833" y="-214.548"/>
+      <point x="375.199" y="-158.726"/>
+      <point x="375.199" y="-66.903" type="curve" smooth="yes"/>
+      <point x="375.199" y="-60.903" type="line"/>
+      <point x="266.812" y="-60.903" type="line"/>
+      <point x="266.812" y="-64.72" type="line" smooth="yes"/>
+      <point x="266.812" y="-100.806"/>
+      <point x="249.726" y="-129.441"/>
+      <point x="206.64" y="-129.441" type="curve" smooth="yes"/>
+      <point x="163.645" y="-129.441"/>
+      <point x="146.559" y="-100.806"/>
+      <point x="146.559" y="-64.72" type="curve" smooth="yes"/>
+      <point x="146.559" y="-60.903" type="line"/>
+      <point x="38.172" y="-60.903" type="line"/>
+      <point x="38.172" y="-66.903" type="line" smooth="yes"/>
+      <point x="38.172" y="-158.726"/>
+      <point x="99.538" y="-214.548"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>397</integer>
+    </dict>
+  </lib>
+</glyph>

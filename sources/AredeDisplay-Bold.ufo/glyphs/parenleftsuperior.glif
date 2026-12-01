@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleftsuperior" format="2">
+  <advance width="236.806"/>
+  <unicode hex="207D"/>
+  <note>
+parenleft
+</note>
+  <outline>
+    <contour>
+      <point x="245.038" y="247.787" type="curve"/>
+      <point x="245.038" y="330.475" type="line"/>
+      <point x="154.611" y="330.475"/>
+      <point x="115.231" y="368.797"/>
+      <point x="115.231" y="455.846" type="curve" smooth="yes"/>
+      <point x="115.231" y="530.68" type="line" smooth="yes"/>
+      <point x="115.231" y="617.73"/>
+      <point x="154.611" y="656.051"/>
+      <point x="245.038" y="656.051" type="curve"/>
+      <point x="245.038" y="743.914" type="line"/>
+      <point x="104.259" y="743.914"/>
+      <point x="25.941" y="671.191"/>
+      <point x="25.941" y="530.68" type="curve" smooth="yes"/>
+      <point x="25.941" y="455.846" type="line" smooth="yes"/>
+      <point x="25.941" y="315.336"/>
+      <point x="104.259" y="247.787"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>parenleftinferior</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>parenleftinferior</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

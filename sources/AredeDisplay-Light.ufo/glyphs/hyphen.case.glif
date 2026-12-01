@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen.case" format="2">
+  <advance width="429.0"/>
+  <note>
+hyphen
+</note>
+  <outline>
+    <contour>
+      <point x="66.5" y="300.5" type="line"/>
+      <point x="362.5" y="300.5" type="line"/>
+      <point x="362.5" y="356.5" type="line"/>
+      <point x="66.5" y="356.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>hyphen</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>hyphen</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:33:03</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Nj" format="2">
+  <advance width="867.999"/>
+  <unicode hex="01CB"/>
+  <anchor x="318.979" y="-2.724" name="bottom"/>
+  <anchor x="317.532" y="663.724" name="top"/>
+  <outline>
+    <component base="N"/>
+    <component base="j" xOffset="635.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

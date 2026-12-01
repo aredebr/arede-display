@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="asterisk" format="2">
+  <advance width="477.0"/>
+  <unicode hex="002A"/>
+  <note>
+asterisk
+</note>
+  <outline>
+    <contour>
+      <point x="30.5" y="440.391" type="line"/>
+      <point x="118.229" y="440.391" type="line"/>
+      <point x="187.267" y="446.786" type="line"/>
+      <point x="190.261" y="442.255" type="line"/>
+      <point x="138.736" y="403.553" type="line"/>
+      <point x="73.18" y="341.868" type="line"/>
+      <point x="107.508" y="310.805" type="line"/>
+      <point x="168.459" y="368.201" type="line"/>
+      <point x="211.858" y="418.931" type="line"/>
+      <point x="221.934" y="414.225" type="line"/>
+      <point x="215.5" y="354.003" type="line"/>
+      <point x="215.5" y="267.548" type="line"/>
+      <point x="261.5" y="267.548" type="line"/>
+      <point x="261.5" y="354.003" type="line"/>
+      <point x="255.066" y="414.225" type="line"/>
+      <point x="265.141" y="418.931" type="line"/>
+      <point x="308.541" y="368.201" type="line"/>
+      <point x="369.491" y="310.805" type="line"/>
+      <point x="403.821" y="341.868" type="line"/>
+      <point x="338.264" y="403.553" type="line"/>
+      <point x="286.739" y="442.255" type="line"/>
+      <point x="289.733" y="446.786" type="line"/>
+      <point x="358.771" y="440.391" type="line"/>
+      <point x="446.5" y="440.391" type="line"/>
+      <point x="446.5" y="488.157" type="line"/>
+      <point x="358.771" y="488.157" type="line"/>
+      <point x="289.733" y="481.762" type="line"/>
+      <point x="286.739" y="486.293" type="line"/>
+      <point x="338.264" y="524.995" type="line"/>
+      <point x="403.821" y="586.68" type="line"/>
+      <point x="369.491" y="617.742" type="line"/>
+      <point x="308.541" y="560.347" type="line"/>
+      <point x="265.141" y="509.617" type="line"/>
+      <point x="255.066" y="514.323" type="line"/>
+      <point x="261.5" y="574.545" type="line"/>
+      <point x="261.5" y="661.0" type="line"/>
+      <point x="215.5" y="661.0" type="line"/>
+      <point x="215.5" y="574.545" type="line"/>
+      <point x="221.934" y="514.323" type="line"/>
+      <point x="211.858" y="509.617" type="line"/>
+      <point x="168.459" y="560.347" type="line"/>
+      <point x="107.508" y="617.742" type="line"/>
+      <point x="73.18" y="586.68" type="line"/>
+      <point x="138.736" y="524.995" type="line"/>
+      <point x="190.261" y="486.293" type="line"/>
+      <point x="187.267" y="481.762" type="line"/>
+      <point x="118.229" y="488.157" type="line"/>
+      <point x="30.5" y="488.157" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:23:23</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cent" format="2">
+  <advance width="563.188"/>
+  <unicode hex="00A2"/>
+  <note>
+cent
+</note>
+  <outline>
+    <contour>
+      <point x="290.062" y="-14.0" type="curve" smooth="yes"/>
+      <point x="431.688" y="-14.0"/>
+      <point x="511.562" y="70.3125"/>
+      <point x="536.062" y="175.0625" type="curve"/>
+      <point x="425.875" y="200.875" type="line"/>
+      <point x="414.5" y="133.875"/>
+      <point x="374.125" y="87.125"/>
+      <point x="292.5" y="87.125" type="curve" smooth="yes"/>
+      <point x="210.875" y="87.125"/>
+      <point x="148.75" y="143.0"/>
+      <point x="148.75" y="242.25" type="curve" smooth="yes"/>
+      <point x="148.75" y="251.875" type="line" smooth="yes"/>
+      <point x="148.75" y="351.125"/>
+      <point x="210.875" y="407.0"/>
+      <point x="292.5" y="407.0" type="curve" smooth="yes"/>
+      <point x="374.125" y="407.0"/>
+      <point x="414.312" y="357.25"/>
+      <point x="422.688" y="294.0625" type="curve"/>
+      <point x="532.875" y="317.4375" type="line"/>
+      <point x="513.188" y="424.4375"/>
+      <point x="431.688" y="508.125"/>
+      <point x="290.062" y="508.125" type="curve" smooth="yes"/>
+      <point x="146.438" y="508.125"/>
+      <point x="35.125" y="414.375"/>
+      <point x="35.125" y="253.6875" type="curve" smooth="yes"/>
+      <point x="35.125" y="240.4375" type="line" smooth="yes"/>
+      <point x="35.125" y="79.75"/>
+      <point x="146.438" y="-14.0"/>
+    </contour>
+    <contour>
+      <point x="241.125" y="-116.0" type="line"/>
+      <point x="343.0" y="-116.0" type="line"/>
+      <point x="343.0" y="612.0" type="line"/>
+      <point x="241.125" y="612.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>C</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>C</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

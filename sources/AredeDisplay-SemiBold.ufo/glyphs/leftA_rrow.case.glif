@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftArrow.case" format="2">
+  <advance width="765.0"/>
+  <note>
+arrowleft
+</note>
+  <outline>
+    <contour>
+      <point x="256.562" y="67.062" type="line"/>
+      <point x="328.875" y="139.375" type="line"/>
+      <point x="218.5" y="249.75" type="line"/>
+      <point x="179.375" y="274.188" type="line"/>
+      <point x="184.812" y="289.875" type="line"/>
+      <point x="230.938" y="282.625" type="line"/>
+      <point x="732.5" y="282.625" type="line"/>
+      <point x="732.5" y="385.75" type="line"/>
+      <point x="230.938" y="385.75" type="line"/>
+      <point x="184.812" y="378.5" type="line"/>
+      <point x="179.375" y="394.188" type="line"/>
+      <point x="218.5" y="418.625" type="line"/>
+      <point x="328.875" y="529.0" type="line"/>
+      <point x="256.562" y="601.312" type="line"/>
+      <point x="26.5" y="371.25" type="line"/>
+      <point x="26.5" y="297.125" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

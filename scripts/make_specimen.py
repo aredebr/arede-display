@@ -7,13 +7,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOC = ROOT / 'documentation'
 ART = DOC / 'article'
-WOFF2 = ROOT / 'fonts/webfonts/AredeDisplay-Regular.woff2'
+WOFF2 = ROOT / 'fonts/webfonts/AredeDisplay[wght].woff2'
 GROTESK = DOC / 'fonts/AredeGrotesk-Regular.woff2'  # Arede Grotesk 1.1, for the pairing section
-VERSION = '1.0'
+VERSION = '2.0'
 
 font = base64.b64encode(WOFF2.read_bytes()).decode()
 grotesk = base64.b64encode(GROTESK.read_bytes()).decode()
-FACE = f'@font-face {{ font-family: "Arede Display"; src: url(data:font/woff2;base64,{font}) format("woff2"); font-weight: 600; }}'
+FACE = f'@font-face {{ font-family: "Arede Display"; src: url(data:font/woff2;base64,{font}) format("woff2"); font-weight: 300 700; }}'
 FACE_G = f'@font-face {{ font-family: "Arede Grotesk"; src: url(data:font/woff2;base64,{grotesk}) format("woff2"); font-weight: 600; }}'
 CSS = '''
 :root { --verde: #29553D; --verde2: #6A8D82; --bege: #F6EBDB; --terra: #8F5447; --laranja: #D67457; }

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni2094" format="2">
+  <advance width="379.875"/>
+  <unicode hex="2094"/>
+  <outline>
+    <contour>
+      <point x="188.625" y="-210.0" type="curve" smooth="yes"/>
+      <point x="294.25" y="-210.0"/>
+      <point x="363.5" y="-137.0"/>
+      <point x="363.5" y="-31.0" type="curve" smooth="yes"/>
+      <point x="363.5" y="-23.0" type="line" smooth="yes"/>
+      <point x="363.5" y="83.0"/>
+      <point x="295.438" y="160.0"/>
+      <point x="190.0" y="160.0" type="curve" smooth="yes"/>
+      <point x="100.438" y="160.0"/>
+      <point x="53.25" y="114.25"/>
+      <point x="29.188" y="70.5" type="curve"/>
+      <point x="94.125" y="36.5" type="line"/>
+      <point x="109.5" y="67.75"/>
+      <point x="132.0" y="91.625"/>
+      <point x="187.0" y="91.625" type="curve" smooth="yes"/>
+      <point x="243.5" y="91.625"/>
+      <point x="281.625" y="48.5625"/>
+      <point x="281.625" y="0.375" type="curve"/>
+      <point x="16.375" y="0.375" type="line"/>
+      <point x="16.375" y="-35.375" type="line" smooth="yes"/>
+      <point x="16.375" y="-139.0"/>
+      <point x="83.0" y="-210.0"/>
+    </contour>
+    <contour>
+      <point x="189.625" y="-141.625" type="curve" smooth="yes"/>
+      <point x="133.875" y="-141.625"/>
+      <point x="102.062" y="-105.75"/>
+      <point x="100.25" y="-61.5" type="curve"/>
+      <point x="281.625" y="-61.5" type="line"/>
+      <point x="277.438" y="-105.75"/>
+      <point x="247.188" y="-141.625"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>ordmasculine</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>ordmasculine</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="radical" format="2">
+  <advance width="585.0"/>
+  <unicode hex="221A"/>
+  <note>
+radical
+</note>
+  <outline>
+    <contour>
+      <point x="218.721" y="0.0" type="line"/>
+      <point x="327.441" y="0.0" type="line"/>
+      <point x="562.5" y="817.0" type="line"/>
+      <point x="500.202" y="817.0" type="line"/>
+      <point x="278.506" y="38.298" type="line"/>
+      <point x="267.687" y="38.298" type="line"/>
+      <point x="175.81" y="356.035" type="line"/>
+      <point x="36.5" y="356.035" type="line"/>
+      <point x="36.5" y="300.489" type="line"/>
+      <point x="131.84" y="300.489" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

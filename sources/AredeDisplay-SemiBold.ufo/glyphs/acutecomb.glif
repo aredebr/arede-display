@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb" format="2">
+  <unicode hex="0301"/>
+  <anchor x="48.861" y="520.156" name="_ringacute"/>
+  <anchor x="114.859" y="465.317" name="_top"/>
+  <outline>
+    <contour>
+      <point x="43.75" y="517.053" type="line"/>
+      <point x="145.927" y="517.053" type="line"/>
+      <point x="248.125" y="658.895" type="line"/>
+      <point x="117.649" y="658.895" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>274</integer>
+    </dict>
+  </lib>
+</glyph>

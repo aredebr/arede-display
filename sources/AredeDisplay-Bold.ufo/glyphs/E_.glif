@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="E" format="2">
+  <advance width="517.812"/>
+  <unicode hex="0045"/>
+  <anchor x="275.891" y="3.02" name="bottom"/>
+  <anchor x="405.458" y="3.02" name="ogonek"/>
+  <anchor x="278.377" y="657.98" name="top"/>
+  <outline>
+    <contour>
+      <point x="45.922" y="0.0" type="line"/>
+      <point x="505.011" y="0.0" type="line"/>
+      <point x="505.011" y="111.165" type="line"/>
+      <point x="177.358" y="111.165" type="line"/>
+      <point x="177.358" y="287.664" type="line"/>
+      <point x="477.835" y="287.664" type="line"/>
+      <point x="477.835" y="398.829" type="line"/>
+      <point x="177.358" y="398.829" type="line"/>
+      <point x="177.358" y="549.835" type="line"/>
+      <point x="505.011" y="549.835" type="line"/>
+      <point x="505.011" y="661.0" type="line"/>
+      <point x="45.922" y="661.0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

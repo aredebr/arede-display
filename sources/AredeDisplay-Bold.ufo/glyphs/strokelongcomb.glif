@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokelongcomb" format="2">
+  <unicode hex="0336"/>
+  <anchor x="381.28" y="496.914" name="_stroke"/>
+  <outline>
+    <contour>
+      <point x="38.172" y="505.634" type="line"/>
+      <point x="724.296" y="505.634" type="line"/>
+      <point x="724.296" y="599.382" type="line"/>
+      <point x="38.172" y="599.382" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>733</integer>
+    </dict>
+  </lib>
+</glyph>

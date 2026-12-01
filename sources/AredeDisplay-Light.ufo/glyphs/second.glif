@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="second" format="2">
+  <advance width="309.0"/>
+  <unicode hex="2033"/>
+  <note>
+uni2033
+</note>
+  <outline>
+    <contour>
+      <point x="186.746" y="427.452" type="line"/>
+      <point x="234.628" y="427.452" type="line"/>
+      <point x="276.5" y="661.0" type="line"/>
+      <point x="211.128" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="38.5" y="427.452" type="line"/>
+      <point x="85.308" y="427.452" type="line"/>
+      <point x="118.98" y="661.0" type="line"/>
+      <point x="53.61" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>minute</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>minute</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

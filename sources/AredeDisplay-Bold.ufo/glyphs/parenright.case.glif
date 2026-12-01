@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenright.case" format="2">
+  <advance width="384.188"/>
+  <note>
+parenright
+</note>
+  <outline>
+    <contour>
+      <point x="-10.597" y="-70.376" type="line"/>
+      <point x="215.193" y="-70.376"/>
+      <point x="333.333" y="43.764"/>
+      <point x="333.333" y="280.394" type="curve" smooth="yes"/>
+      <point x="333.333" y="380.606" type="line" smooth="yes"/>
+      <point x="333.333" y="617.236"/>
+      <point x="215.193" y="731.376"/>
+      <point x="-10.597" y="731.376" type="curve"/>
+      <point x="-10.597" y="614.272" type="line"/>
+      <point x="134.569" y="614.578"/>
+      <point x="205.484" y="540.382"/>
+      <point x="205.484" y="376.969" type="curve" smooth="yes"/>
+      <point x="205.484" y="284.031" type="line" smooth="yes"/>
+      <point x="205.484" y="120.618"/>
+      <point x="134.569" y="46.421"/>
+      <point x="-10.597" y="46.728" type="curve"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>parenright</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>bracketright</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.layer.leftMetricsKey</key>
+      <string>=parenright+10</string>
+    </dict>
+  </lib>
+</glyph>

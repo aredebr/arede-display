@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tdotbelow" format="2">
+  <advance width="553.0"/>
+  <unicode hex="1E6C"/>
+  <anchor x="276.688" y="3.103" name="bottom"/>
+  <anchor x="276.5" y="465.317" name="strokeC"/>
+  <anchor x="276.5" y="657.897" name="top"/>
+  <outline>
+    <component base="T"/>
+    <component base="dotbelowcomb" xOffset="157.375" yOffset="3.103"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

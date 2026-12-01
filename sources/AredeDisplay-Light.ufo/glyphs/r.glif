@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="r" format="2">
+  <advance width="346.063"/>
+  <unicode hex="0072"/>
+  <anchor x="105.635" y="0.0" name="bottom"/>
+  <anchor x="198.963" y="485.973" name="top"/>
+  <outline>
+    <contour>
+      <point x="70.483" y="0.0" type="line"/>
+      <point x="130.652" y="0.0" type="line"/>
+      <point x="130.652" y="329.085" type="line" smooth="yes"/>
+      <point x="130.652" y="380.069"/>
+      <point x="173.568" y="430.882"/>
+      <point x="229.148" y="430.882" type="curve" smooth="yes"/>
+      <point x="332.516" y="430.882" type="line"/>
+      <point x="332.516" y="485.903" type="line"/>
+      <point x="235.837" y="485.903" type="line" smooth="yes"/>
+      <point x="180.234" y="485.903"/>
+      <point x="133.977" y="475.125"/>
+      <point x="99.741" y="432.473" type="curve" smooth="yes"/>
+      <point x="79.635" y="407.452"/>
+      <point x="70.528" y="373.155"/>
+      <point x="70.459" y="334.492" type="curve" smooth="yes"/>
+      <point x="70.292" y="241.04" type="line"/>
+      <point x="70.483" y="149.444" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>idotless</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Oslash" format="2">
+  <advance width="641.0"/>
+  <unicode hex="00D8"/>
+  <note>
+Oslash
+</note>
+  <anchor x="320.493" y="3.047" name="bottom"/>
+  <anchor x="429.596" y="657.953" name="horn"/>
+  <anchor x="334.712" y="3.047" name="ogonek"/>
+  <anchor x="320.493" y="657.953" name="top"/>
+  <outline>
+    <component base="O"/>
+    <component base="slashlongcomb" xOffset="66.49" yOffset="0.056"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

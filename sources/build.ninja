@@ -1,0 +1,250 @@
+# buildVariable: Build a variable font from a source file
+rule buildVariable
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner fontmake $
+      --output-path $out -o variable $fontmake_type $in $args $stamp
+  description = buildVariable
+
+# fix: Run gftools-fix
+rule fix
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner gftools-fix-font $
+      -o $out $args $in $stamp
+  description = fix
+
+# buildStat: Build a STAT table from one or more source files
+rule buildSTAT-operation
+  command = gftools-gen-stat --out $tempdir $args -- $in && mv $finalfile $
+      $out $stamp
+rule buildSTAT-postprocess
+  command = gftools-gen-stat --inplace $args -- $in $stamp
+
+# compress: Compress to webfont
+rule compress
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner fonttools $
+      ttLib.woff2 compress -o $out $in $stamp
+  description = compress
+
+# instantiateUfo: Create instance UFOs from a Glyphs or designspace file
+rule instantiateUfo
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner fontmake -i $
+      "$instance_name" -o ufo $fontmake_type $in $args $stamp
+  description = instantiateUfo
+
+# buildTTF: Build a TTF from a source file
+rule buildTTF
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner fontmake $
+      --output-path $out -o ttf $fontmake_type $in $args $stamp
+  description = buildTTF
+
+# buildOTF: Build a OTF from a source file
+rule buildOTF
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner fontmake $
+      --output-path $out -o otf $fontmake_type $in $args $stamp
+  description = buildOTF
+
+# copy: Copy a file
+rule copy
+  command = /usr/local/bin/python3.13 -m gftools.jobrunner cp $in $out $stamp
+  description = copy
+
+# Generating /tmp/tmpd4kpz91q
+build /tmp/tmpd4kpz91q: buildVariable AredeDisplay.designspace
+  operation = buildVariable
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+# Generating instance_ufos/AredeDisplay-Light.ufo.json
+build instance_ufos/AredeDisplay-Light.ufo.json: instantiateUfo $
+    AredeDisplay.designspace
+  operation = instantiateUfo
+  instance_name = Arede Display Light
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+  args =  --ufo-structure=json --output-dir instance_ufos
+# Generating instance_ufos/AredeDisplay-Regular.ufo.json
+build instance_ufos/AredeDisplay-Regular.ufo.json: instantiateUfo $
+    AredeDisplay.designspace
+  operation = instantiateUfo
+  instance_name = Arede Display Regular
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+  args =  --ufo-structure=json --output-dir instance_ufos
+# Generating instance_ufos/AredeDisplay-Medium.ufo.json
+build instance_ufos/AredeDisplay-Medium.ufo.json: instantiateUfo $
+    AredeDisplay.designspace
+  operation = instantiateUfo
+  instance_name = Arede Display Medium
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+  args =  --ufo-structure=json --output-dir instance_ufos
+# Generating instance_ufos/AredeDisplay-SemiBold.ufo.json
+build instance_ufos/AredeDisplay-SemiBold.ufo.json: instantiateUfo $
+    AredeDisplay.designspace
+  operation = instantiateUfo
+  instance_name = Arede Display SemiBold
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+  args =  --ufo-structure=json --output-dir instance_ufos
+# Generating instance_ufos/AredeDisplay-Bold.ufo.json
+build instance_ufos/AredeDisplay-Bold.ufo.json: instantiateUfo $
+    AredeDisplay.designspace
+  operation = instantiateUfo
+  instance_name = Arede Display Bold
+  fontmake_type = -m
+  fontmake_args =  --verbose WARNING 
+  args =  --ufo-structure=json --output-dir instance_ufos
+# Postprocessing  with BuildSTAT
+build /tmp/tmpos98xgfc.buildStatstamp: buildSTAT-postprocess $
+    ../fonts/variable/AredeDisplay[wght].ttf | $
+    ../fonts/variable/AredeDisplay[wght].ttf
+  stamp =  && touch /tmp/tmpos98xgfc.buildStatstamp
+  postprocess = buildStat
+# Generating ../fonts/webfonts/AredeDisplay[wght].woff2
+build ../fonts/webfonts/AredeDisplay[wght].woff2: compress $
+    ../fonts/variable/AredeDisplay[wght].ttf | /tmp/tmpos98xgfc.buildStatstamp
+  operation = compress
+# Generating ../fonts/webfonts/AredeDisplay-Light.woff2
+build ../fonts/webfonts/AredeDisplay-Light.woff2: compress $
+    ../fonts/ttf/AredeDisplay-Light.ttf
+  operation = compress
+# Generating ../fonts/webfonts/AredeDisplay-Regular.woff2
+build ../fonts/webfonts/AredeDisplay-Regular.woff2: compress $
+    ../fonts/ttf/AredeDisplay-Regular.ttf
+  operation = compress
+# Generating ../fonts/webfonts/AredeDisplay-Medium.woff2
+build ../fonts/webfonts/AredeDisplay-Medium.woff2: compress $
+    ../fonts/ttf/AredeDisplay-Medium.ttf
+  operation = compress
+# Generating ../fonts/webfonts/AredeDisplay-SemiBold.woff2
+build ../fonts/webfonts/AredeDisplay-SemiBold.woff2: compress $
+    ../fonts/ttf/AredeDisplay-SemiBold.ttf
+  operation = compress
+# Generating ../fonts/webfonts/AredeDisplay-Bold.woff2
+build ../fonts/webfonts/AredeDisplay-Bold.woff2: compress $
+    ../fonts/ttf/AredeDisplay-Bold.ttf
+  operation = compress
+# Generating ../fonts/variable/AredeDisplay[wght].ttf
+build ../fonts/variable/AredeDisplay[wght].ttf: fix /tmp/tmpd4kpz91q
+  operation = fix
+  args = 
+# Generating /tmp/tmpqenjp6_8
+build /tmp/tmpqenjp6_8: buildTTF instance_ufos/AredeDisplay-Light.ufo.json
+  operation = buildTTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating /tmp/tmpmodzyedp
+build /tmp/tmpmodzyedp: buildOTF instance_ufos/AredeDisplay-Light.ufo.json
+  operation = buildOTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating ../fonts/ttf/AredeDisplay-Light.ttf
+build ../fonts/ttf/AredeDisplay-Light.ttf: fix /tmp/tmpqenjp6_8
+  operation = fix
+  args = 
+# Generating ../fonts/otf/AredeDisplay-Light.otf
+build ../fonts/otf/AredeDisplay-Light.otf: fix /tmp/tmpmodzyedp
+  operation = fix
+  args = 
+# Generating /tmp/tmph1fh7d5b
+build /tmp/tmph1fh7d5b: buildTTF instance_ufos/AredeDisplay-Regular.ufo.json
+  operation = buildTTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating /tmp/tmps0ak1cdh
+build /tmp/tmps0ak1cdh: buildOTF instance_ufos/AredeDisplay-Regular.ufo.json
+  operation = buildOTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating ../fonts/ttf/AredeDisplay-Regular.ttf
+build ../fonts/ttf/AredeDisplay-Regular.ttf: fix /tmp/tmph1fh7d5b
+  operation = fix
+  args = 
+# Generating ../fonts/otf/AredeDisplay-Regular.otf
+build ../fonts/otf/AredeDisplay-Regular.otf: fix /tmp/tmps0ak1cdh
+  operation = fix
+  args = 
+# Generating /tmp/tmp7uqtm7rh
+build /tmp/tmp7uqtm7rh: buildTTF instance_ufos/AredeDisplay-Medium.ufo.json
+  operation = buildTTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating /tmp/tmpfz9em2il
+build /tmp/tmpfz9em2il: buildOTF instance_ufos/AredeDisplay-Medium.ufo.json
+  operation = buildOTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating ../fonts/ttf/AredeDisplay-Medium.ttf
+build ../fonts/ttf/AredeDisplay-Medium.ttf: fix /tmp/tmp7uqtm7rh
+  operation = fix
+  args = 
+# Generating ../fonts/otf/AredeDisplay-Medium.otf
+build ../fonts/otf/AredeDisplay-Medium.otf: fix /tmp/tmpfz9em2il
+  operation = fix
+  args = 
+# Generating /tmp/tmp7k7ootbb
+build /tmp/tmp7k7ootbb: buildTTF instance_ufos/AredeDisplay-SemiBold.ufo.json
+  operation = buildTTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating /tmp/tmp0vtua2fa
+build /tmp/tmp0vtua2fa: buildOTF instance_ufos/AredeDisplay-SemiBold.ufo.json
+  operation = buildOTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating ../fonts/ttf/AredeDisplay-SemiBold.ttf
+build ../fonts/ttf/AredeDisplay-SemiBold.ttf: fix /tmp/tmp7k7ootbb
+  operation = fix
+  args = 
+# Generating ../fonts/otf/AredeDisplay-SemiBold.otf
+build ../fonts/otf/AredeDisplay-SemiBold.otf: fix /tmp/tmp0vtua2fa
+  operation = fix
+  args = 
+# Generating /tmp/tmpzqs_qhu7
+build /tmp/tmpzqs_qhu7: buildTTF instance_ufos/AredeDisplay-Bold.ufo.json
+  operation = buildTTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating /tmp/tmpkn1kpnh3
+build /tmp/tmpkn1kpnh3: buildOTF instance_ufos/AredeDisplay-Bold.ufo.json
+  operation = buildOTF
+  args = --filter ...  --filter FlattenComponentsFilter --filter $
+      DecomposeTransformedComponentsFilter
+  fontmake_type = -u
+  fontmake_args =  --verbose WARNING 
+# Generating ../fonts/ttf/AredeDisplay-Bold.ttf
+build ../fonts/ttf/AredeDisplay-Bold.ttf: fix /tmp/tmpzqs_qhu7
+  operation = fix
+  args = 
+# Generating ../fonts/otf/AredeDisplay-Bold.otf
+build ../fonts/otf/AredeDisplay-Bold.otf: fix /tmp/tmpkn1kpnh3
+  operation = fix
+  args = 
+default /tmp/tmpos98xgfc.buildStatstamp $
+    ../fonts/webfonts/AredeDisplay[wght].woff2 $
+    ../fonts/webfonts/AredeDisplay-Light.woff2 $
+    ../fonts/webfonts/AredeDisplay-Regular.woff2 $
+    ../fonts/webfonts/AredeDisplay-Medium.woff2 $
+    ../fonts/webfonts/AredeDisplay-SemiBold.woff2 $
+    ../fonts/webfonts/AredeDisplay-Bold.woff2 $
+    ../fonts/otf/AredeDisplay-Light.otf $
+    ../fonts/otf/AredeDisplay-Regular.otf $
+    ../fonts/otf/AredeDisplay-Medium.otf $
+    ../fonts/otf/AredeDisplay-SemiBold.otf ../fonts/otf/AredeDisplay-Bold.otf

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Icircumflex" format="2">
+  <advance width="324.25"/>
+  <unicode hex="00CE"/>
+  <anchor x="162.125" y="3.047" name="bottom"/>
+  <anchor x="162.125" y="3.047" name="ogonek"/>
+  <anchor x="162.125" y="657.953" name="top"/>
+  <anchor x="332.0" y="729.0" name="side"/>
+  <outline>
+    <component base="I"/>
+    <component base="circumflexcomb.case" xOffset="-69.876" yOffset="-3.047"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

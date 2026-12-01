@@ -1,4 +1,5 @@
+gftools>=0.9.80
 fontmake>=3.9
 fonttools[woff,unicode]>=4.50
 brotli>=1.1
-fontbakery>=0.13
+fontbakery[googlefonts]>=0.13

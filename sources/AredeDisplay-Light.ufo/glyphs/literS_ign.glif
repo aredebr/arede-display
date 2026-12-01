@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="literSign" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2113"/>
+  <outline>
+    <contour>
+      <point x="284.5" y="0.0" type="curve" smooth="yes"/>
+      <point x="414.5" y="0.0" type="line"/>
+      <point x="414.5" y="53.519" type="line"/>
+      <point x="296.5" y="53.519" type="line" smooth="yes"/>
+      <point x="273.522" y="53.519"/>
+      <point x="266.5" y="61.921"/>
+      <point x="266.5" y="78.477" type="curve" smooth="yes"/>
+      <point x="266.5" y="225.232" type="line"/>
+      <point x="385.387" y="262.918"/>
+      <point x="458.5" y="351.192"/>
+      <point x="458.5" y="508.029" type="curve" smooth="yes"/>
+      <point x="458.5" y="612.74"/>
+      <point x="400.512" y="674.096"/>
+      <point x="319.5" y="674.096" type="curve" smooth="yes"/>
+      <point x="246.433" y="674.096"/>
+      <point x="206.5" y="634.687"/>
+      <point x="206.5" y="564.583" type="curve" smooth="yes"/>
+      <point x="206.5" y="262.292" type="line"/>
+      <point x="172.5" y="255.534"/>
+      <point x="134.5" y="252.623"/>
+      <point x="92.5" y="252.623" type="curve"/>
+      <point x="92.5" y="205.049" type="line"/>
+      <point x="133.5" y="205.049"/>
+      <point x="171.5" y="207.96"/>
+      <point x="206.5" y="214.718" type="curve"/>
+      <point x="206.5" y="71.728" type="line" smooth="yes"/>
+      <point x="206.5" y="25.694"/>
+      <point x="233.474" y="0.0"/>
+    </contour>
+    <contour>
+      <point x="266.5" y="281.121" type="curve"/>
+      <point x="266.5" y="565.824" type="line" smooth="yes"/>
+      <point x="266.5" y="603.449"/>
+      <point x="282.515" y="621.976"/>
+      <point x="319.5" y="621.976" type="curve" smooth="yes"/>
+      <point x="367.495" y="621.976"/>
+      <point x="400.5" y="579.164"/>
+      <point x="400.5" y="505.843" type="curve" smooth="yes"/>
+      <point x="400.5" y="383.985"/>
+      <point x="354.486" y="315.517"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:45:59</string>
+    </dict>
+  </lib>
+</glyph>

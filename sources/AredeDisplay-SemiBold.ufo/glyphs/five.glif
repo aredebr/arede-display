@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="five" format="2">
+  <advance width="568.0"/>
+  <unicode hex="0035"/>
+  <note>
+five
+</note>
+  <outline>
+    <contour>
+      <point x="241.552" y="0.0" type="curve" smooth="yes"/>
+      <point x="334.301" y="0.0" type="line" smooth="yes"/>
+      <point x="398.525" y="0.0"/>
+      <point x="461.258" y="21.24"/>
+      <point x="504.406" y="70.218" type="curve" smooth="yes"/>
+      <point x="534.444" y="104.315"/>
+      <point x="547.926" y="151.485"/>
+      <point x="547.926" y="197.67" type="curve" smooth="yes"/>
+      <point x="547.926" y="201.412" type="line" smooth="yes"/>
+      <point x="547.926" y="247.598"/>
+      <point x="534.443" y="294.768"/>
+      <point x="504.406" y="328.864" type="curve" smooth="yes"/>
+      <point x="461.258" y="377.842"/>
+      <point x="398.525" y="399.082"/>
+      <point x="334.301" y="399.082" type="curve" smooth="yes"/>
+      <point x="141.72" y="399.082" type="line"/>
+      <point x="160.712" y="564.9" type="line"/>
+      <point x="537.926" y="564.9" type="line"/>
+      <point x="537.926" y="661.0" type="line"/>
+      <point x="58.244" y="661.0" type="line"/>
+      <point x="27.98" y="397.245" type="line"/>
+      <point x="27.98" y="302.982" type="line"/>
+      <point x="141.326" y="302.982" type="line"/>
+      <point x="237.944" y="302.992" type="line"/>
+      <point x="340.089" y="302.982" type="line" smooth="yes"/>
+      <point x="396.798" y="302.976"/>
+      <point x="434.526" y="261.625"/>
+      <point x="434.526" y="211.351" type="curve" smooth="yes"/>
+      <point x="434.526" y="187.731" type="line" smooth="yes"/>
+      <point x="434.526" y="137.457"/>
+      <point x="396.798" y="96.1"/>
+      <point x="340.089" y="96.1" type="curve" smooth="yes"/>
+      <point x="235.764" y="96.1" type="line" smooth="yes"/>
+      <point x="179.055" y="96.1"/>
+      <point x="141.326" y="137.457"/>
+      <point x="141.326" y="187.731" type="curve" smooth="yes"/>
+      <point x="141.326" y="199.222" type="line"/>
+      <point x="27.926" y="199.222" type="line"/>
+      <point x="27.926" y="151.485"/>
+      <point x="41.408" y="104.314"/>
+      <point x="71.446" y="70.218" type="curve" smooth="yes"/>
+      <point x="114.595" y="21.24"/>
+      <point x="177.327" y="0.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

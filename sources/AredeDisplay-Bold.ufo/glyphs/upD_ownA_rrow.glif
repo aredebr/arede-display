@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upDownArrow" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2195"/>
+  <note>
+arrowupdn
+</note>
+  <outline>
+    <contour>
+      <point x="228.558" y="328.948" type="line"/>
+      <point x="356.442" y="328.948" type="line"/>
+      <point x="356.442" y="445.001" type="line"/>
+      <point x="348.66" y="487.854" type="line"/>
+      <point x="365.418" y="493.538" type="line"/>
+      <point x="390.474" y="454.119" type="line"/>
+      <point x="488.576" y="362.352" type="line"/>
+      <point x="574.328" y="443.997" type="line"/>
+      <point x="338.82" y="666.405" type="line"/>
+      <point x="246.18" y="666.405" type="line"/>
+      <point x="10.672" y="443.997" type="line"/>
+      <point x="96.424" y="362.352" type="line"/>
+      <point x="194.526" y="454.119" type="line"/>
+      <point x="219.581" y="493.538" type="line"/>
+      <point x="236.34" y="487.854" type="line"/>
+      <point x="228.558" y="445.001" type="line"/>
+    </contour>
+    <contour>
+      <point x="246.18" y="-5.405" type="line"/>
+      <point x="338.82" y="-5.405" type="line"/>
+      <point x="574.328" y="217.004" type="line"/>
+      <point x="488.576" y="298.648" type="line"/>
+      <point x="390.474" y="206.881" type="line"/>
+      <point x="365.418" y="167.462" type="line"/>
+      <point x="348.66" y="173.146" type="line"/>
+      <point x="356.442" y="215.999" type="line"/>
+      <point x="356.442" y="332.052" type="line"/>
+      <point x="228.558" y="332.052" type="line"/>
+      <point x="228.558" y="215.999" type="line"/>
+      <point x="236.34" y="173.146" type="line"/>
+      <point x="219.581" y="167.462" type="line"/>
+      <point x="194.526" y="206.881" type="line"/>
+      <point x="96.424" y="298.648" type="line"/>
+      <point x="10.672" y="217.004" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

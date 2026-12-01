@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcommaaccent" format="2">
+  <advance width="244.625"/>
+  <unicode hex="013C"/>
+  <anchor x="100.526" y="0.0" name="bottom"/>
+  <anchor x="150.663" y="661.0" name="sidecaron"/>
+  <anchor x="100.526" y="661.0" name="top"/>
+  <outline>
+    <component base="l"/>
+    <component base="commaaccentcomb" xOffset="-9.474"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

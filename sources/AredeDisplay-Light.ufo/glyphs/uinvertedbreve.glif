@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uinvertedbreve" format="2">
+  <advance width="575.938"/>
+  <unicode hex="0217"/>
+  <anchor x="281.648" y="0.0" name="bottom"/>
+  <anchor x="536.183" y="485.973" name="horn"/>
+  <anchor x="476.643" y="0.0" name="ogonek"/>
+  <anchor x="284.731" y="485.973" name="top"/>
+  <outline>
+    <component base="u"/>
+    <component base="breveinvertedcomb" xOffset="85.718" yOffset="28.806"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="strokemidcomb" format="2">
+  <advance width="421.812"/>
+  <anchor x="139.188" y="494.125" name="_stroke"/>
+  <anchor x="121.062" y="494.125" name="_strokeB"/>
+  <anchor x="210.812" y="494.125" name="_strokeC"/>
+  <outline>
+    <contour>
+      <point x="45.688" y="308.625" type="line"/>
+      <point x="375.938" y="308.625" type="line"/>
+      <point x="375.938" y="391.125" type="line"/>
+      <point x="45.688" y="391.125" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

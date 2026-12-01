@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb" format="2">
+  <unicode hex="0309"/>
+  <anchor x="153.702" y="468.106" name="_top"/>
+  <outline>
+    <contour>
+      <point x="111.827" y="506.377" type="line"/>
+      <point x="202.841" y="506.377" type="line"/>
+      <point x="199.958" y="543.169" type="line"/>
+      <point x="249.074" y="543.169"/>
+      <point x="290.468" y="573.274"/>
+      <point x="290.468" y="626.507" type="curve" smooth="yes"/>
+      <point x="290.468" y="694.899"/>
+      <point x="223.215" y="722.645"/>
+      <point x="155.034" y="722.645" type="curve" smooth="yes"/>
+      <point x="112.379" y="722.645"/>
+      <point x="69.365" y="714.828"/>
+      <point x="38.172" y="705.66" type="curve"/>
+      <point x="59.157" y="623.004" type="line"/>
+      <point x="83.446" y="629.337"/>
+      <point x="111.92" y="636.507"/>
+      <point x="148.525" y="636.507" type="curve" smooth="yes"/>
+      <point x="175.711" y="636.507"/>
+      <point x="193.302" y="627.847"/>
+      <point x="193.302" y="611.336" type="curve" smooth="yes"/>
+      <point x="193.302" y="596.536"/>
+      <point x="179.928" y="588.142"/>
+      <point x="145.272" y="588.142" type="curve" smooth="yes"/>
+      <point x="106.683" y="588.142" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>321</integer>
+    </dict>
+  </lib>
+</glyph>

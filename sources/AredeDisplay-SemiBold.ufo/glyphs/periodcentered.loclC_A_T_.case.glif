@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="periodcentered.loclCAT.case" format="2">
+  <advance width="181.0"/>
+  <outline>
+    <contour>
+      <point x="58.062" y="267.875" type="curve" smooth="yes"/>
+      <point x="101.062" y="267.875"/>
+      <point x="133.625" y="298.0"/>
+      <point x="133.625" y="342.625" type="curve" smooth="yes"/>
+      <point x="133.625" y="387.25"/>
+      <point x="101.062" y="417.375"/>
+      <point x="58.062" y="417.375" type="curve" smooth="yes"/>
+      <point x="15.062" y="417.375"/>
+      <point x="-17.5" y="387.25"/>
+      <point x="-17.5" y="342.625" type="curve" smooth="yes"/>
+      <point x="-17.5" y="298.0"/>
+      <point x="15.062" y="267.875"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/10/02 00:23:27</string>
+    </dict>
+  </lib>
+</glyph>

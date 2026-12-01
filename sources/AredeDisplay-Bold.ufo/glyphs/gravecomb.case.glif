@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gravecomb.case" format="2">
+  <anchor x="179.919" y="661.0" name="_top"/>
+  <outline>
+    <contour>
+      <point x="144.183" y="718.634" type="line"/>
+      <point x="260.753" y="718.634" type="line"/>
+      <point x="190.387" y="849.731" type="line"/>
+      <point x="38.172" y="849.731" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>264</integer>
+    </dict>
+  </lib>
+</glyph>
