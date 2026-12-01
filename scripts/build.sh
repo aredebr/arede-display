@@ -16,6 +16,6 @@ fi
 
 rm -rf fonts sources/instance_ufos
 gftools builder sources/config.yaml
-rm -rf sources/instance_ufos
+rm -rf sources/instance_ufos sources/build.ninja sources/.ninja_log
 echo "== done"
 ls -la fonts/*
