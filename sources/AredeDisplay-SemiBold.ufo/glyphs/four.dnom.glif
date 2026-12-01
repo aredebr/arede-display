@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four.dnom" format="2">
+  <advance width="313.3"/>
+  <outline>
+    <contour>
+      <point x="192.528" y="0.0" type="line"/>
+      <point x="278.528" y="0.0" type="line"/>
+      <point x="278.528" y="81.33" type="line"/>
+      <point x="306.32" y="81.33" type="line"/>
+      <point x="306.32" y="153.33" type="line"/>
+      <point x="278.528" y="153.33" type="line"/>
+      <point x="278.528" y="330.5" type="line"/>
+      <point x="192.078" y="330.5" type="line"/>
+      <point x="-5.452" y="145.364" type="line"/>
+      <point x="-5.452" y="81.33" type="line"/>
+      <point x="192.528" y="81.33" type="line"/>
+    </contour>
+    <contour>
+      <point x="192.528" y="226.905" type="line"/>
+      <point x="192.528" y="153.33" type="line"/>
+      <point x="114.118" y="153.33" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

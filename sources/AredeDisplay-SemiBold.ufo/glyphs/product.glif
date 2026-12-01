@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="product" format="2">
+  <advance width="585.0"/>
+  <unicode hex="220F"/>
+  <note>
+product
+</note>
+  <outline>
+    <contour>
+      <point x="43.125" y="-200.0" type="line"/>
+      <point x="156.75" y="-200.0" type="line"/>
+      <point x="156.75" y="558.329" type="line"/>
+      <point x="425.25" y="558.329" type="line"/>
+      <point x="425.25" y="-200.0" type="line"/>
+      <point x="538.875" y="-200.0" type="line"/>
+      <point x="538.875" y="661.0" type="line"/>
+      <point x="43.125" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

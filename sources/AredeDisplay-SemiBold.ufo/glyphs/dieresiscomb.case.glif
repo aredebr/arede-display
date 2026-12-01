@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb.case" format="2">
+  <anchor x="226.9375" y="661.0" name="_top"/>
+  <anchor x="226.9375" y="849.625" name="top"/>
+  <outline>
+    <contour>
+      <point x="334.75" y="716.5" type="curve" smooth="yes"/>
+      <point x="377.75" y="716.5"/>
+      <point x="410.125" y="745.625"/>
+      <point x="410.125" y="791.062" type="curve" smooth="yes"/>
+      <point x="410.125" y="836.5"/>
+      <point x="377.75" y="865.625"/>
+      <point x="334.75" y="865.625" type="curve" smooth="yes"/>
+      <point x="291.75" y="865.625"/>
+      <point x="259.375" y="836.5"/>
+      <point x="259.375" y="791.062" type="curve" smooth="yes"/>
+      <point x="259.375" y="745.625"/>
+      <point x="291.75" y="716.5"/>
+    </contour>
+    <contour>
+      <point x="119.125" y="716.5" type="curve" smooth="yes"/>
+      <point x="162.125" y="716.5"/>
+      <point x="194.5" y="745.625"/>
+      <point x="194.5" y="791.062" type="curve" smooth="yes"/>
+      <point x="194.5" y="836.5"/>
+      <point x="162.125" y="865.625"/>
+      <point x="119.125" y="865.625" type="curve" smooth="yes"/>
+      <point x="76.125" y="865.625"/>
+      <point x="43.75" y="836.5"/>
+      <point x="43.75" y="791.062" type="curve" smooth="yes"/>
+      <point x="43.75" y="745.625"/>
+      <point x="76.125" y="716.5"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>410</integer>
+    </dict>
+  </lib>
+</glyph>

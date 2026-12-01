@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflex" format="2">
+  <advance width="426.0"/>
+  <unicode hex="02C6"/>
+  <anchor x="213.0" y="465.317" name="_top"/>
+  <anchor x="404.432" y="572.072" name="side"/>
+  <anchor x="213.0" y="648.601" name="top"/>
+  <outline>
+    <component base="circumflexcomb" xOffset="-17.5"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>circumflexcomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft.case" format="2">
+  <advance width="301.0"/>
+  <note>
+bracketleft
+</note>
+  <outline>
+    <contour>
+      <point x="138.5" y="-42.0" type="curve" smooth="yes"/>
+      <point x="288.5" y="-42.0" type="line"/>
+      <point x="288.5" y="13.986" type="line"/>
+      <point x="155.5" y="13.986" type="line" smooth="yes"/>
+      <point x="136.512" y="13.986"/>
+      <point x="128.5" y="22.313"/>
+      <point x="128.5" y="38.946" type="curve" smooth="yes"/>
+      <point x="128.5" y="622.054" type="line" smooth="yes"/>
+      <point x="128.5" y="638.687"/>
+      <point x="136.512" y="647.014"/>
+      <point x="155.5" y="647.014" type="curve" smooth="yes"/>
+      <point x="288.5" y="647.014" type="line"/>
+      <point x="288.5" y="703.0" type="line"/>
+      <point x="138.5" y="703.0" type="line" smooth="yes"/>
+      <point x="99.473" y="703.0"/>
+      <point x="70.5" y="674.648"/>
+      <point x="70.5" y="633.008" type="curve" smooth="yes"/>
+      <point x="70.5" y="27.992" type="line" smooth="yes"/>
+      <point x="70.5" y="-13.648"/>
+      <point x="99.473" y="-42.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>bracketleft</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>braceleft</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.layer.rightMetricsKey</key>
+      <string>=braceleft+10</string>
+    </dict>
+  </lib>
+</glyph>

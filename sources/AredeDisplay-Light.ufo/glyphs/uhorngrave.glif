@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorngrave" format="2">
+  <advance width="618.001"/>
+  <unicode hex="1EEB"/>
+  <anchor x="264.148" y="0.0" name="bottom"/>
+  <anchor x="518.683" y="485.973" name="horn"/>
+  <anchor x="459.143" y="0.0" name="ogonek"/>
+  <anchor x="267.231" y="485.973" name="top"/>
+  <outline>
+    <component base="uhorn" xOffset="-17.5"/>
+    <component base="gravecomb" xOffset="97.273" yOffset="28.806"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

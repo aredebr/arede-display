@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ocircumflexhookabove" format="2">
+  <advance width="591.0"/>
+  <unicode hex="1ED5"/>
+  <anchor x="295.7" y="0.0" name="bottom"/>
+  <anchor x="388.4" y="494.1" name="horn"/>
+  <anchor x="307.6" y="0.0" name="ogonek"/>
+  <anchor x="295.7" y="494.1" name="top"/>
+  <anchor x="504.125" y="608.25" name="side"/>
+  <outline>
+    <component base="o"/>
+    <component base="circumflexcomb" xOffset="65.2" yOffset="28.808"/>
+    <component base="hookabovecomb_side" xOffset="324.425" yOffset="135.538"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

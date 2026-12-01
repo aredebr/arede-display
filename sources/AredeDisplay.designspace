@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="300" maximum="700" default="600">
+      <map input="300" output="59.95"/>
+      <map input="400" output="78"/>
+      <map input="500" output="96"/>
+      <map input="600" output="113.5"/>
+      <map input="700" output="132"/>
+      <labels>
+        <label uservalue="300" name="Light"/>
+        <label uservalue="400" name="Regular" elidable="true"/>
+        <label uservalue="500" name="Medium"/>
+        <label uservalue="600" name="SemiBold"/>
+        <label uservalue="700" name="Bold"/>
+      </labels>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="AredeDisplay-Light.ufo" name="Arede Display Light" familyname="Arede Display" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="59.95"/>
+      </location>
+    </source>
+    <source filename="AredeDisplay-SemiBold.ufo" name="Arede Display SemiBold" familyname="Arede Display" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="113.5"/>
+      </location>
+    </source>
+    <source filename="AredeDisplay-Bold.ufo" name="Arede Display Bold" familyname="Arede Display" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="132"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Arede Display Light" familyname="Arede Display" stylename="Light" filename="instances/AredeDisplay-Light.ufo" stylemapfamilyname="Arede Display Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="59.95"/>
+      </location>
+    </instance>
+    <instance name="Arede Display Regular" familyname="Arede Display" stylename="Regular" filename="instances/AredeDisplay-Regular.ufo" stylemapfamilyname="Arede Display" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="78"/>
+      </location>
+    </instance>
+    <instance name="Arede Display Medium" familyname="Arede Display" stylename="Medium" filename="instances/AredeDisplay-Medium.ufo" stylemapfamilyname="Arede Display Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="96"/>
+      </location>
+    </instance>
+    <instance name="Arede Display SemiBold" familyname="Arede Display" stylename="SemiBold" filename="instances/AredeDisplay-SemiBold.ufo" stylemapfamilyname="Arede Display SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="113.5"/>
+      </location>
+    </instance>
+    <instance name="Arede Display Bold" familyname="Arede Display" stylename="Bold" filename="instances/AredeDisplay-Bold.ufo" stylemapfamilyname="Arede Display" stylemapstylename="bold">
+      <location>
+        <dimension name="Weight" xvalue="132"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

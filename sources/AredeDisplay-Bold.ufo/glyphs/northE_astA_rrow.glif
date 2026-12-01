@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="585.914"/>
+  <unicode hex="2197"/>
+  <note>
+uni2197
+</note>
+  <outline>
+    <contour>
+      <point x="114.161" y="-12.183" type="line"/>
+      <point x="381.113" y="255.86" type="line"/>
+      <point x="409.478" y="295.683" type="line"/>
+      <point x="427.118" y="288.5" type="line"/>
+      <point x="414.661" y="240.586" type="line"/>
+      <point x="414.661" y="98.263" type="line"/>
+      <point x="533.962" y="98.263" type="line"/>
+      <point x="533.962" y="430.806" type="line"/>
+      <point x="467.855" y="496.914" type="line"/>
+      <point x="135.403" y="496.914" type="line"/>
+      <point x="135.403" y="379.613" type="line"/>
+      <point x="275.634" y="379.613" type="line"/>
+      <point x="323.548" y="392.07" type="line"/>
+      <point x="330.731" y="374.43" type="line"/>
+      <point x="290.908" y="346.064" type="line"/>
+      <point x="22.866" y="79.113" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="l" format="2">
+  <advance width="277.367"/>
+  <unicode hex="006C"/>
+  <note>
+l
+</note>
+  <anchor x="116.862" y="0.0" name="bottom"/>
+  <anchor x="173.689" y="661.0" name="sidecaron"/>
+  <anchor x="116.862" y="661.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="253.986" y="0.0" type="curve" smooth="yes"/>
+      <point x="260.887" y="0.0" type="line"/>
+      <point x="260.887" y="110.087" type="line"/>
+      <point x="241.044" y="110.087" type="line" smooth="yes"/>
+      <point x="205.54" y="110.087"/>
+      <point x="182.866" y="136.007"/>
+      <point x="182.866" y="171.252" type="curve" smooth="yes"/>
+      <point x="182.866" y="661.0" type="line"/>
+      <point x="50.88" y="661.0" type="line"/>
+      <point x="50.88" y="166.251" type="line" smooth="yes"/>
+      <point x="50.88" y="128.419"/>
+      <point x="61.758" y="88.914"/>
+      <point x="86.976" y="59.124" type="curve" smooth="yes"/>
+      <point x="125.453" y="13.671"/>
+      <point x="187.389" y="0.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:49:13</string>
+    </dict>
+  </lib>
+</glyph>

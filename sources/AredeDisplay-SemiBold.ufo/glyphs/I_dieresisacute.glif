@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Idieresisacute" format="2">
+  <advance width="319.0"/>
+  <unicode hex="1E2E"/>
+  <anchor x="159.5" y="3.103" name="bottom"/>
+  <anchor x="159.5" y="3.103" name="ogonek"/>
+  <anchor x="159.5" y="657.897" name="top"/>
+  <outline>
+    <component base="I"/>
+    <component base="dieresiscomb.case" xOffset="-67.437" yOffset="-3.103"/>
+    <component base="acutecomb.case" xOffset="43.563" yOffset="185.522"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mdotbelow" format="2">
+  <advance width="823.0"/>
+  <unicode hex="1E42"/>
+  <anchor x="411.5" y="-2.99" name="bottom"/>
+  <outline>
+    <component base="M"/>
+    <component base="dotbelowcomb" xOffset="299.5" yOffset="-2.99"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

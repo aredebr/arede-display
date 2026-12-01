@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commercialMinusSign" format="2">
+  <advance width="652.875"/>
+  <unicode hex="2052"/>
+  <outline>
+    <contour>
+      <point x="91.935" y="-10.962" type="line"/>
+      <point x="632.875" y="617.673" type="line"/>
+      <point x="560.94" y="671.962" type="line"/>
+      <point x="20.0" y="43.327" type="line"/>
+    </contour>
+    <contour>
+      <point x="523.705" y="-13.096" type="curve" smooth="yes"/>
+      <point x="576.602" y="-13.096"/>
+      <point x="622.939" y="26.272"/>
+      <point x="622.939" y="82.731" type="curve" smooth="yes"/>
+      <point x="622.939" y="138.332"/>
+      <point x="579.821" y="178.557"/>
+      <point x="523.705" y="178.557" type="curve" smooth="yes"/>
+      <point x="467.59" y="178.557"/>
+      <point x="424.471" y="137.551"/>
+      <point x="424.471" y="82.731" type="curve" smooth="yes"/>
+      <point x="424.471" y="27.87"/>
+      <point x="469.202" y="-13.096"/>
+    </contour>
+    <contour>
+      <point x="141.344" y="482.443" type="curve" smooth="yes"/>
+      <point x="194.242" y="482.443"/>
+      <point x="240.578" y="521.81"/>
+      <point x="240.578" y="578.269" type="curve" smooth="yes"/>
+      <point x="240.578" y="633.87"/>
+      <point x="197.461" y="674.096"/>
+      <point x="141.344" y="674.096" type="curve" smooth="yes"/>
+      <point x="85.229" y="674.096"/>
+      <point x="42.11" y="633.09"/>
+      <point x="42.11" y="578.269" type="curve" smooth="yes"/>
+      <point x="42.11" y="523.409"/>
+      <point x="86.841" y="482.443"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,9 +1,11 @@
 # gftools builder configuration (https://github.com/googlefonts/gftools)
 # Build with: gftools builder sources/config.yaml
 sources:
-  - AredeDisplay-Regular.ufo
+  - AredeDisplay.designspace
 familyName: Arede Display
-buildVariable: false
+axisOrder:
+  - wght
+buildVariable: true
 buildStatic: true
 buildOTF: true
 buildTTF: true

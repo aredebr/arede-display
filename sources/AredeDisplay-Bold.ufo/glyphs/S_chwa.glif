@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Schwa" format="2">
+  <advance width="617.366"/>
+  <unicode hex="018F"/>
+  <outline>
+    <contour>
+      <point x="307.591" y="-13.096" type="curve" smooth="yes"/>
+      <point x="479.178" y="-13.096"/>
+      <point x="586.145" y="82.034"/>
+      <point x="586.145" y="247.245" type="curve" smooth="yes"/>
+      <point x="586.145" y="428.301" type="line" smooth="yes"/>
+      <point x="586.145" y="585.238"/>
+      <point x="481.368" y="674.096"/>
+      <point x="307.591" y="674.096" type="curve" smooth="yes"/>
+      <point x="135.996" y="674.096"/>
+      <point x="31.22" y="585.238"/>
+      <point x="31.22" y="443.374" type="curve" smooth="yes"/>
+      <point x="31.22" y="441.813" type="line"/>
+      <point x="167.253" y="441.813" type="line"/>
+      <point x="167.253" y="443.164" type="line" smooth="yes"/>
+      <point x="167.253" y="503.977"/>
+      <point x="216.442" y="551.3"/>
+      <point x="307.591" y="551.3" type="curve" smooth="yes"/>
+      <point x="398.739" y="551.3"/>
+      <point x="447.93" y="503.977"/>
+      <point x="447.93" y="430.173" type="curve" smooth="yes"/>
+      <point x="447.93" y="241.217" type="line" smooth="yes"/>
+      <point x="447.93" y="154.944"/>
+      <point x="400.922" y="109.7"/>
+      <point x="307.591" y="109.7" type="curve" smooth="yes"/>
+      <point x="214.259" y="109.7"/>
+      <point x="167.253" y="154.944"/>
+      <point x="167.253" y="241.217" type="curve" smooth="yes"/>
+      <point x="167.253" y="248.002" type="line"/>
+      <point x="447.93" y="248.002" type="line"/>
+      <point x="447.93" y="372.875" type="line"/>
+      <point x="31.22" y="372.875" type="line"/>
+      <point x="31.22" y="247.245" type="line" smooth="yes"/>
+      <point x="31.22" y="82.051"/>
+      <point x="136.009" y="-13.096"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

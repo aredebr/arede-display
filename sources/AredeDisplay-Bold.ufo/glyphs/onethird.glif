@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="onethird" format="2">
+  <advance width="710.495"/>
+  <unicode hex="2153"/>
+  <outline>
+    <component base="one.numr" xOffset="-17.5"/>
+    <component base="fraction" xOffset="-20.293"/>
+    <component base="three.dnom" xOffset="381.608"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>one.numr</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>one.numr</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/10/02 00:02:52</string>
+    </dict>
+  </lib>
+</glyph>

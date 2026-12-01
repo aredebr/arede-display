@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tlinebelow" format="2">
+  <advance width="427.0"/>
+  <unicode hex="1E6F"/>
+  <anchor x="243.5" y="0.0" name="bottom"/>
+  <anchor x="242.5" y="762.0" name="sidecaron"/>
+  <anchor x="198.5" y="652.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="162.5" y="-144.0" type="line"/>
+      <point x="372.5" y="-144.0" type="line"/>
+      <point x="372.5" y="-92.0" type="line"/>
+      <point x="162.5" y="-92.0" type="line"/>
+    </contour>
+    <component base="t"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>t</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

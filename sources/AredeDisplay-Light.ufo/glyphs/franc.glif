@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="franc" format="2">
+  <advance width="539.0"/>
+  <unicode hex="20A3"/>
+  <outline>
+    <contour>
+      <point x="100.5" y="0.0" type="line"/>
+      <point x="164.5" y="0.0" type="line"/>
+      <point x="164.5" y="311.714" type="line"/>
+      <point x="487.501" y="311.714" type="line"/>
+      <point x="487.501" y="368.921" type="line"/>
+      <point x="164.5" y="368.921" type="line"/>
+      <point x="164.5" y="603.793" type="line"/>
+      <point x="516.5" y="603.793" type="line"/>
+      <point x="516.5" y="661.0" type="line"/>
+      <point x="100.5" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="14.5" y="128.896" type="line"/>
+      <point x="339.5" y="128.896" type="line"/>
+      <point x="339.5" y="181.121" type="line"/>
+      <point x="14.5" y="181.121" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>peso</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>F</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ijacute" format="2">
+  <advance width="464.0"/>
+  <unicode hex="E132"/>
+  <note>
+ij
+</note>
+  <anchor x="115.5" y="0.0" name="bottom"/>
+  <anchor x="115.5" y="0.0" name="ogonek"/>
+  <anchor x="115.5" y="496.0" name="top"/>
+  <outline>
+    <component base="iacute"/>
+    <component base="jacute" xOffset="231.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

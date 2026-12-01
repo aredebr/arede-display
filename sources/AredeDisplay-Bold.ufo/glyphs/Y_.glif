@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Y" format="2">
+  <advance width="590.828"/>
+  <unicode hex="0059"/>
+  <note>
+Y
+</note>
+  <anchor x="295.414" y="-2.7" name="bottom"/>
+  <anchor x="295.414" y="663.7" name="top"/>
+  <outline>
+    <contour>
+      <point x="229.697" y="0.0" type="line"/>
+      <point x="361.131" y="0.0" type="line"/>
+      <point x="361.131" y="234.437" type="line"/>
+      <point x="601.059" y="661.0" type="line"/>
+      <point x="453.957" y="661.0" type="line"/>
+      <point x="298.92" y="374.264" type="line"/>
+      <point x="291.908" y="374.264" type="line"/>
+      <point x="136.871" y="661.0" type="line"/>
+      <point x="-10.231" y="661.0" type="line"/>
+      <point x="229.697" y="234.437" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

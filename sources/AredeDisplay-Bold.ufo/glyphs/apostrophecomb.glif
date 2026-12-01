@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="apostrophecomb" format="2">
+  <advance width="230.839"/>
+  <note>
+quoteright
+</note>
+  <anchor x="53.775" y="468.106" name="_apostrophe"/>
+  <outline>
+    <contour>
+      <point x="53.773" y="513.653" type="line"/>
+      <point x="87.505" y="513.653" type="line" smooth="yes"/>
+      <point x="156.554" y="513.653"/>
+      <point x="194.887" y="547.56"/>
+      <point x="194.887" y="613.713" type="curve" smooth="yes"/>
+      <point x="194.887" y="700.291" type="line" smooth="yes"/>
+      <point x="194.887" y="757.103"/>
+      <point x="162.093" y="788.037"/>
+      <point x="115.42" y="788.037" type="curve" smooth="yes"/>
+      <point x="68.838" y="788.037"/>
+      <point x="35.952" y="757.096"/>
+      <point x="35.952" y="704.274" type="curve" smooth="yes"/>
+      <point x="35.952" y="658.242"/>
+      <point x="68.737" y="628.28"/>
+      <point x="115.42" y="628.28" type="curve" smooth="yes"/>
+      <point x="126.511" y="628.28" type="line"/>
+      <point x="126.511" y="612.572" type="line" smooth="yes"/>
+      <point x="126.511" y="586.933"/>
+      <point x="116.296" y="577.222"/>
+      <point x="84.597" y="577.222" type="curve" smooth="yes"/>
+      <point x="53.773" y="577.222" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>period</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>period</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

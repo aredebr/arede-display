@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one.dnom" format="2">
+  <advance width="146.22"/>
+  <outline>
+    <contour>
+      <point x="77.86" y="0.0" type="line"/>
+      <point x="120.896" y="0.0" type="line"/>
+      <point x="120.896" y="330.5" type="line"/>
+      <point x="73.035" y="330.5" type="line"/>
+      <point x="0.856" y="267.15" type="line"/>
+      <point x="0.856" y="226.361" type="line"/>
+      <point x="77.86" y="293.396" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

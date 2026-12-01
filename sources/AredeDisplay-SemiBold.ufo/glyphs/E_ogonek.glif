@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eogonek" format="2">
+  <advance width="521.438"/>
+  <unicode hex="0118"/>
+  <anchor x="277.438" y="3.103" name="bottom"/>
+  <anchor x="410.938" y="3.103" name="ogonek"/>
+  <anchor x="280.0" y="657.897" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="ogonekcomb" xOffset="308.75" yOffset="3.103"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

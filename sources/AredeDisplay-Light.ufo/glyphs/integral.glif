@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="integral" format="2">
+  <advance width="585.0"/>
+  <unicode hex="222B"/>
+  <note>
+integral
+</note>
+  <outline>
+    <contour>
+      <point x="130.5" y="-200.0" type="line"/>
+      <point x="254.5" y="-200.0" type="line" smooth="yes"/>
+      <point x="293.524" y="-200.0"/>
+      <point x="322.5" y="-173.769"/>
+      <point x="322.5" y="-134.084" type="curve" smooth="yes"/>
+      <point x="322.5" y="580.494" type="line" smooth="yes"/>
+      <point x="322.5" y="597.127"/>
+      <point x="330.512" y="605.454"/>
+      <point x="349.5" y="605.454" type="curve" smooth="yes"/>
+      <point x="454.5" y="605.454" type="line"/>
+      <point x="454.5" y="661.0" type="line"/>
+      <point x="330.5" y="661.0" type="line" smooth="yes"/>
+      <point x="291.476" y="661.0"/>
+      <point x="262.5" y="634.769"/>
+      <point x="262.5" y="595.084" type="curve" smooth="yes"/>
+      <point x="262.5" y="-116.319" type="line" smooth="yes"/>
+      <point x="262.5" y="-136.127"/>
+      <point x="254.488" y="-144.454"/>
+      <point x="235.5" y="-144.454" type="curve" smooth="yes"/>
+      <point x="130.5" y="-144.454" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

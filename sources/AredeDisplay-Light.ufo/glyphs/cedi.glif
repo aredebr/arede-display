@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cedi" format="2">
+  <advance width="606.001"/>
+  <unicode hex="20B5"/>
+  <outline>
+    <contour>
+      <point x="316.5" y="-20.587" type="curve" smooth="yes"/>
+      <point x="477.522" y="-20.587"/>
+      <point x="567.499" y="79.417"/>
+      <point x="567.499" y="228.067" type="curve" smooth="yes"/>
+      <point x="567.499" y="241.727" type="line"/>
+      <point x="503.5" y="241.727" type="line"/>
+      <point x="503.5" y="226.302" type="line" smooth="yes"/>
+      <point x="503.5" y="118.874"/>
+      <point x="445.496" y="44.216"/>
+      <point x="316.5" y="44.216" type="curve" smooth="yes"/>
+      <point x="185.513" y="44.216"/>
+      <point x="110.5" y="120.954"/>
+      <point x="110.5" y="254.994" type="curve" smooth="yes"/>
+      <point x="110.5" y="406.006" type="line" smooth="yes"/>
+      <point x="110.5" y="540.046"/>
+      <point x="185.513" y="616.784"/>
+      <point x="316.5" y="616.784" type="curve" smooth="yes"/>
+      <point x="445.496" y="616.784"/>
+      <point x="503.5" y="542.126"/>
+      <point x="503.5" y="434.698" type="curve" smooth="yes"/>
+      <point x="503.5" y="426.757" type="line"/>
+      <point x="567.499" y="426.757" type="line"/>
+      <point x="567.499" y="431.381" type="line" smooth="yes"/>
+      <point x="567.499" y="581.583"/>
+      <point x="477.522" y="681.587"/>
+      <point x="316.5" y="681.587" type="curve" smooth="yes"/>
+      <point x="153.454" y="681.587"/>
+      <point x="46.5" y="581.704"/>
+      <point x="46.5" y="404.135" type="curve" smooth="yes"/>
+      <point x="46.5" y="256.865" type="line" smooth="yes"/>
+      <point x="46.5" y="79.296"/>
+      <point x="153.454" y="-20.587"/>
+    </contour>
+    <contour>
+      <point x="284.5" y="-116.0" type="line"/>
+      <point x="344.5" y="-116.0" type="line"/>
+      <point x="344.5" y="777.0" type="line"/>
+      <point x="284.5" y="777.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>C</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

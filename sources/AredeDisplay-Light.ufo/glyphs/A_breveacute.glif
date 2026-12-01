@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Abreveacute" format="2">
+  <advance width="593.0"/>
+  <unicode hex="1EAE"/>
+  <anchor x="296.501" y="-2.99" name="bottom"/>
+  <anchor x="562.318" y="-2.99" name="ogonek"/>
+  <anchor x="296.501" y="663.99" name="top"/>
+  <outline>
+    <component base="A"/>
+    <component base="brevecomb_acutecomb.case" xOffset="93.501" yOffset="2.99"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

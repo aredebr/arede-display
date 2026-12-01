@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <anchor x="110.0" y="457.192" name="_top"/>
+  <outline>
+    <contour>
+      <point x="152.0" y="707.999" type="line"/>
+      <point x="127.0" y="707.999" type="line" smooth="yes"/>
+      <point x="81.962" y="707.999"/>
+      <point x="60.0" y="687.189"/>
+      <point x="60.0" y="638.454" type="curve" smooth="yes"/>
+      <point x="60.0" y="579.784" type="line" smooth="yes"/>
+      <point x="60.0" y="546.602"/>
+      <point x="82.942" y="526.545"/>
+      <point x="110.0" y="526.545" type="curve" smooth="yes"/>
+      <point x="138.049" y="526.545"/>
+      <point x="160.0" y="546.687"/>
+      <point x="160.0" y="574.383" type="curve" smooth="yes"/>
+      <point x="160.0" y="603.09"/>
+      <point x="137.031" y="622.271"/>
+      <point x="110.0" y="622.271" type="curve" smooth="yes"/>
+      <point x="100.0" y="622.271" type="line"/>
+      <point x="100.0" y="637.623" type="line" smooth="yes"/>
+      <point x="100.0" y="655.796"/>
+      <point x="108.032" y="667.35"/>
+      <point x="131.0" y="667.35" type="curve" smooth="yes"/>
+      <point x="152.0" y="667.35" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/09/27 11:38:44</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>220</integer>
+    </dict>
+  </lib>
+</glyph>

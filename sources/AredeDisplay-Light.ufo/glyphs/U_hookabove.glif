@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Uhookabove" format="2">
+  <advance width="629.0"/>
+  <unicode hex="1EE6"/>
+  <anchor x="314.9" y="3.344" name="bottom"/>
+  <anchor x="595.006" y="657.656" name="horn"/>
+  <anchor x="401.88" y="3.344" name="ogonek"/>
+  <anchor x="314.51" y="657.656" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="hookabovecomb.case" xOffset="162.51" yOffset="-13.344"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>hookabovecomb.case</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

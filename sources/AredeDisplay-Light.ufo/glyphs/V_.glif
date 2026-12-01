@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="V" format="2">
+  <advance width="585.0"/>
+  <unicode hex="0056"/>
+  <note>
+V
+</note>
+  <outline>
+    <contour>
+      <point x="205.789" y="0.0" type="line"/>
+      <point x="379.211" y="0.0" type="line"/>
+      <point x="574.5" y="661.0" type="line"/>
+      <point x="511.39" y="661.0" type="line"/>
+      <point x="339.658" y="53.881" type="line"/>
+      <point x="245.342" y="53.881" type="line"/>
+      <point x="73.61" y="661.0" type="line"/>
+      <point x="10.5" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:24:01</string>
+    </dict>
+  </lib>
+</glyph>

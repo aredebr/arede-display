@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="otildemacron" format="2">
+  <advance width="597.5"/>
+  <unicode hex="022D"/>
+  <anchor x="298.948" y="0.0" name="bottom"/>
+  <anchor x="398.737" y="485.973" name="horn"/>
+  <anchor x="311.758" y="0.0" name="ogonek"/>
+  <anchor x="298.948" y="485.973" name="top"/>
+  <outline>
+    <component base="o"/>
+    <component base="tildecomb" xOffset="86.984" yOffset="28.806"/>
+    <component base="macroncomb" xOffset="88.973" yOffset="123.536"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guarani" format="2">
+  <advance width="626.438"/>
+  <unicode hex="20B2"/>
+  <outline>
+    <contour>
+      <point x="294.625" y="-20.587" type="curve" smooth="yes"/>
+      <point x="401.629" y="-20.587"/>
+      <point x="437.122" y="30.719"/>
+      <point x="452.823" y="64.778" type="curve"/>
+      <point x="470.562" y="64.778" type="line"/>
+      <point x="470.562" y="0.0" type="line"/>
+      <point x="580.562" y="0.0" type="line"/>
+      <point x="580.562" y="334.948" type="line"/>
+      <point x="411.75" y="334.948" type="line"/>
+      <point x="411.75" y="233.796" type="line"/>
+      <point x="463.312" y="233.796" type="line"/>
+      <point x="463.312" y="225.791" type="line" smooth="yes"/>
+      <point x="463.312" y="146.621"/>
+      <point x="419.12" y="91.446"/>
+      <point x="316.5" y="91.446" type="curve" smooth="yes"/>
+      <point x="213.135" y="91.446"/>
+      <point x="154.375" y="153.426"/>
+      <point x="154.375" y="250.931" type="curve" smooth="yes"/>
+      <point x="154.375" y="410.069" type="line" smooth="yes"/>
+      <point x="154.375" y="507.546"/>
+      <point x="213.138" y="568.034"/>
+      <point x="314.875" y="568.034" type="curve" smooth="yes"/>
+      <point x="416.246" y="568.034"/>
+      <point x="462.937" y="511.134"/>
+      <point x="462.937" y="436.112" type="curve" smooth="yes"/>
+      <point x="462.937" y="428.805" type="line"/>
+      <point x="580.562" y="428.805" type="line"/>
+      <point x="580.562" y="432.722" type="line" smooth="yes"/>
+      <point x="580.562" y="581.488"/>
+      <point x="484.024" y="681.587"/>
+      <point x="314.875" y="681.587" type="curve" smooth="yes"/>
+      <point x="143.704" y="681.587"/>
+      <point x="35.125" y="580.079"/>
+      <point x="35.125" y="408.198" type="curve" smooth="yes"/>
+      <point x="35.125" y="252.802" type="line" smooth="yes"/>
+      <point x="35.125" y="80.875"/>
+      <point x="148.567" y="-20.587"/>
+    </contour>
+    <contour>
+      <point x="261.75" y="-116.0" type="line"/>
+      <point x="370.5" y="-116.0" type="line"/>
+      <point x="370.5" y="777.0" type="line"/>
+      <point x="261.75" y="777.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>G</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>G</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

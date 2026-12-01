@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="R" format="2">
+  <advance width="605.28"/>
+  <unicode hex="0052"/>
+  <note>
+R
+</note>
+  <anchor x="304.058" y="3.02" name="bottom"/>
+  <anchor x="292.51" y="657.98" name="top"/>
+  <outline>
+    <contour>
+      <point x="45.922" y="0.0" type="line"/>
+      <point x="177.358" y="0.0" type="line"/>
+      <point x="177.358" y="280.426" type="line"/>
+      <point x="314.681" y="280.426" type="line"/>
+      <point x="454.45" y="0.0" type="line"/>
+      <point x="597.99" y="0.0" type="line"/>
+      <point x="447.963" y="300.994" type="line"/>
+      <point x="463.819" y="306.658"/>
+      <point x="491.147" y="323.128"/>
+      <point x="512.002" y="347.258" type="curve" smooth="yes"/>
+      <point x="540.854" y="380.641"/>
+      <point x="553.718" y="426.025"/>
+      <point x="553.718" y="468.892" type="curve" smooth="yes"/>
+      <point x="553.718" y="472.534" type="line" smooth="yes"/>
+      <point x="553.718" y="515.402"/>
+      <point x="540.923" y="560.844"/>
+      <point x="512.002" y="594.169" type="curve" smooth="yes"/>
+      <point x="471.988" y="640.276"/>
+      <point x="411.054" y="661.0"/>
+      <point x="351.825" y="661.0" type="curve" smooth="yes"/>
+      <point x="45.922" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="177.358" y="391.59" type="line"/>
+      <point x="177.358" y="549.835" type="line"/>
+      <point x="345.418" y="549.835" type="line" smooth="yes"/>
+      <point x="392.877" y="549.835"/>
+      <point x="422.282" y="516.726"/>
+      <point x="422.282" y="472.534" type="curve" smooth="yes"/>
+      <point x="422.282" y="468.892" type="line" smooth="yes"/>
+      <point x="422.282" y="424.698"/>
+      <point x="392.877" y="391.59"/>
+      <point x="345.418" y="391.59" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="amacron" format="2">
+  <advance width="599.0"/>
+  <unicode hex="0101"/>
+  <anchor x="269.107" y="0.0" name="bottom"/>
+  <anchor x="453.593" y="0.0" name="ogonek"/>
+  <anchor x="272.251" y="495.975" name="top"/>
+  <outline>
+    <component base="a"/>
+    <component base="macroncomb" xOffset="68.276"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

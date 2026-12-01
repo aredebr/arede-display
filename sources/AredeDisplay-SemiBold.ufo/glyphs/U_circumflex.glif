@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ucircumflex" format="2">
+  <advance width="635.5"/>
+  <unicode hex="00DB"/>
+  <anchor x="318.125" y="3.103" name="bottom"/>
+  <anchor x="587.625" y="657.897" name="horn"/>
+  <anchor x="401.812" y="3.103" name="ogonek"/>
+  <anchor x="317.75" y="657.897" name="top"/>
+  <anchor x="528.875" y="731.625" name="side"/>
+  <outline>
+    <component base="U"/>
+    <component base="circumflexcomb.case" xOffset="86.688" yOffset="-3.103"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecaron" format="2">
+  <advance width="519.0"/>
+  <unicode hex="011A"/>
+  <anchor x="276.398" y="3.047" name="bottom"/>
+  <anchor x="407.254" y="3.047" name="ogonek"/>
+  <anchor x="278.909" y="657.953" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="caroncomb.case" xOffset="46.909" yOffset="-3.047"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

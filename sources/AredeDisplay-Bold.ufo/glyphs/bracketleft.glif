@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bracketleft" format="2">
+  <advance width="325.925"/>
+  <unicode hex="005B"/>
+  <note>
+bracketleft
+</note>
+  <outline>
+    <contour>
+      <point x="155.962" y="-247.462" type="curve" smooth="yes"/>
+      <point x="327.79" y="-247.462" type="line"/>
+      <point x="327.79" y="-134.434" type="line"/>
+      <point x="205.704" y="-134.434" type="line" smooth="yes"/>
+      <point x="186.716" y="-134.434"/>
+      <point x="178.704" y="-126.107"/>
+      <point x="178.704" y="-107.168" type="curve" smooth="yes"/>
+      <point x="178.704" y="577.052" type="line" smooth="yes"/>
+      <point x="178.704" y="593.685"/>
+      <point x="186.716" y="602.012"/>
+      <point x="205.704" y="602.012" type="curve" smooth="yes"/>
+      <point x="327.79" y="602.012" type="line"/>
+      <point x="327.79" y="718.462" type="line"/>
+      <point x="155.962" y="718.462" type="line" smooth="yes"/>
+      <point x="95.107" y="718.462"/>
+      <point x="50.855" y="677.014"/>
+      <point x="50.855" y="613.108" type="curve" smooth="yes"/>
+      <point x="50.855" y="-145.53" type="line" smooth="yes"/>
+      <point x="50.855" y="-206.014"/>
+      <point x="95.107" y="-247.462"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>l</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>braceleft</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nlinebelow" format="2">
+  <advance width="574.75"/>
+  <unicode hex="1E49"/>
+  <anchor x="56.132" y="495.975" name="apostrophe"/>
+  <anchor x="289.188" y="0.0" name="bottom"/>
+  <anchor x="283.768" y="495.975" name="top"/>
+  <outline>
+    <component base="n"/>
+    <component base="macronbelowcomb" xOffset="85.213"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

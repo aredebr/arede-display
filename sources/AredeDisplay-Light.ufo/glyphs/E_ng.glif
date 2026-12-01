@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eng" format="2">
+  <advance width="625.999"/>
+  <unicode hex="014A"/>
+  <note>
+Eng
+</note>
+  <outline>
+    <contour>
+      <point x="68.5" y="0.0" type="line"/>
+      <point x="132.5" y="0.0" type="line"/>
+      <point x="132.5" y="622.965" type="line"/>
+      <point x="145.156" y="622.965" type="line"/>
+      <point x="431.156" y="0.0" type="line"/>
+      <point x="557.499" y="0.0" type="line"/>
+      <point x="557.499" y="661.0" type="line"/>
+      <point x="493.5" y="661.0" type="line"/>
+      <point x="493.5" y="39.024" type="line"/>
+      <point x="480.844" y="39.024" type="line"/>
+      <point x="194.844" y="661.0" type="line"/>
+      <point x="68.5" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="358.5" y="-200.0" type="line"/>
+      <point x="481.5" y="-200.0" type="line" smooth="yes"/>
+      <point x="527.539" y="-200.0"/>
+      <point x="557.499" y="-178.678"/>
+      <point x="557.499" y="-129.67" type="curve" smooth="yes"/>
+      <point x="557.499" y="6.206" type="line"/>
+      <point x="495.5" y="6.206" type="line"/>
+      <point x="495.5" y="-118.114" type="line" smooth="yes"/>
+      <point x="495.5" y="-137.502"/>
+      <point x="488.478" y="-145.905"/>
+      <point x="466.5" y="-145.905" type="curve" smooth="yes"/>
+      <point x="358.5" y="-145.905" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>N</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>N</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

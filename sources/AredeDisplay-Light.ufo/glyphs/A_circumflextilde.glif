@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Acircumflextilde" format="2">
+  <advance width="593.0"/>
+  <unicode hex="1EAA"/>
+  <anchor x="296.501" y="-2.99" name="bottom"/>
+  <anchor x="562.318" y="-2.99" name="ogonek"/>
+  <anchor x="296.501" y="663.99" name="top"/>
+  <anchor x="480.0" y="743.0" name="side"/>
+  <outline>
+    <component base="A"/>
+    <component base="circumflexcomb.case" xOffset="69.5" yOffset="2.99"/>
+    <component base="tildecomb.case" xOffset="76.5" yOffset="162.99"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

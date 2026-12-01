@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="peseta" format="2">
+  <advance width="727.204"/>
+  <unicode hex="20A7"/>
+  <outline>
+    <contour>
+      <point x="113.414" y="0.0" type="line"/>
+      <point x="251.629" y="0.0" type="line"/>
+      <point x="251.629" y="223.274" type="line"/>
+      <point x="404.065" y="223.274" type="line" smooth="yes"/>
+      <point x="535.051" y="223.274"/>
+      <point x="635.07" y="305.9"/>
+      <point x="635.07" y="435.486" type="curve" smooth="yes"/>
+      <point x="635.07" y="448.788" type="line" smooth="yes"/>
+      <point x="635.07" y="578.327"/>
+      <point x="540.312" y="661.0"/>
+      <point x="404.065" y="661.0" type="curve" smooth="yes"/>
+      <point x="113.414" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="251.629" y="348.148" type="line"/>
+      <point x="251.629" y="536.126" type="line"/>
+      <point x="390.516" y="536.126" type="line" smooth="yes"/>
+      <point x="455.256" y="536.126"/>
+      <point x="496.855" y="501.658"/>
+      <point x="496.855" y="446.814" type="curve" smooth="yes"/>
+      <point x="496.855" y="437.46" type="line" smooth="yes"/>
+      <point x="496.855" y="382.642"/>
+      <point x="454.341" y="348.148"/>
+      <point x="390.516" y="348.148" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="21.048" y="388.739" type="line"/>
+      <point x="708.339" y="388.739" type="line"/>
+      <point x="708.339" y="495.533" type="line"/>
+      <point x="21.048" y="495.533" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>peso</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>peso</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:38:42</string>
+    </dict>
+  </lib>
+</glyph>

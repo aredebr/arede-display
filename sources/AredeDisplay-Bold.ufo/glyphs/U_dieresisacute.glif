@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Udieresisacute" format="2">
+  <advance width="637.0"/>
+  <unicode hex="01D7"/>
+  <anchor x="318.869" y="3.047" name="bottom"/>
+  <anchor x="585.922" y="657.953" name="horn"/>
+  <anchor x="401.796" y="3.047" name="ogonek"/>
+  <anchor x="318.498" y="657.953" name="top"/>
+  <outline>
+    <component base="U"/>
+    <component base="dieresiscomb.case" xOffset="86.497" yOffset="-3.047"/>
+    <component base="acutecomb.case" xOffset="200.497" yOffset="194.953"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

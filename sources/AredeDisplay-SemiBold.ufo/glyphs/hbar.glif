@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbar" format="2">
+  <advance width="580.0"/>
+  <unicode hex="0127"/>
+  <note>
+hbar
+</note>
+  <anchor x="292.0" y="0.0" name="bottom"/>
+  <anchor x="55.5" y="494.1" name="strokeA"/>
+  <anchor x="112.3" y="661" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="strokeshortcomb" xOffset="-60.1"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>n</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/11 15:50:19</string>
+    </dict>
+  </lib>
+</glyph>

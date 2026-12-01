@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglright.case" format="2">
+  <advance width="440.125"/>
+  <note>
+guilsinglright
+</note>
+  <outline>
+    <contour>
+      <point x="50.875" y="81.0" type="line"/>
+      <point x="56.875" y="81.0" type="line"/>
+      <point x="405.625" y="253.25" type="line"/>
+      <point x="405.625" y="384.125" type="line"/>
+      <point x="56.875" y="556.375" type="line"/>
+      <point x="50.875" y="556.375" type="line"/>
+      <point x="50.875" y="434.875" type="line"/>
+      <point x="292.375" y="326.938" type="line"/>
+      <point x="292.375" y="310.438" type="line"/>
+      <point x="50.875" y="202.5" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>guilsinglright</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>guilsinglright</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

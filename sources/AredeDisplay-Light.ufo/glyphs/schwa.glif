@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="schwa" format="2">
+  <advance width="585.501"/>
+  <unicode hex="0259"/>
+  <anchor x="883.644" y="971.973" name="top"/>
+  <anchor x="966.856" y="486.0" name="ogonek"/>
+  <anchor x="886.875" y="486.0" name="bottom"/>
+  <outline>
+    <component base="e" xScale="-1.0" yScale="-1.0" xOffset="580.5005" yOffset="486.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

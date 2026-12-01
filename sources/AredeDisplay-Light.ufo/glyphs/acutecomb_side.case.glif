@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acutecomb_side.case" format="2">
+  <anchor x="117.0" y="661.0" name="_side"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="737.999" type="line"/>
+      <point x="119.0" y="737.999" type="line"/>
+      <point x="189.0" y="860.001" type="line"/>
+      <point x="117.0" y="860.001" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.Export</key>
+      <false/>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>249</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="AE" format="2">
+  <advance width="784.72"/>
+  <unicode hex="00C6"/>
+  <note>
+AE
+</note>
+  <anchor x="407.767" y="657.897" name="top"/>
+  <outline>
+    <contour>
+      <point x="356.466" y="0.0" type="line"/>
+      <point x="772.231" y="0.0" type="line"/>
+      <point x="772.231" y="124.874" type="line"/>
+      <point x="492.488" y="124.874" type="line"/>
+      <point x="492.488" y="271.075" type="line"/>
+      <point x="738.128" y="271.075" type="line"/>
+      <point x="738.128" y="395.951" type="line"/>
+      <point x="492.488" y="395.951" type="line"/>
+      <point x="492.488" y="536.126" type="line"/>
+      <point x="766.061" y="536.126" type="line"/>
+      <point x="766.061" y="661.0" type="line"/>
+      <point x="356.466" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="-0.414" y="0.0" type="line"/>
+      <point x="141.277" y="0.0" type="line"/>
+      <point x="188.403" y="140.742" type="line"/>
+      <point x="356.735" y="140.742" type="line"/>
+      <point x="356.735" y="267.694" type="line"/>
+      <point x="230.897" y="267.694" type="line"/>
+      <point x="337.354" y="586.002" type="line"/>
+      <point x="356.735" y="586.002" type="line"/>
+      <point x="356.735" y="661.0" type="line"/>
+      <point x="228.758" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>A</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>E</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

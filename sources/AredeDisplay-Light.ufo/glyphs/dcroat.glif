@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcroat" format="2">
+  <advance width="615.5"/>
+  <unicode hex="0111"/>
+  <note>
+dcroat
+</note>
+  <anchor x="314.878" y="0.0" name="bottom"/>
+  <anchor x="576.997" y="660.977" name="sidecaron"/>
+  <anchor x="576.997" y="485.973" name="strokeB"/>
+  <outline>
+    <component base="d"/>
+    <component base="strokeshortcomb" xOffset="276.621" yOffset="-0.002"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="manat" format="2">
+  <advance width="649.0"/>
+  <unicode hex="20BC"/>
+  <outline>
+    <contour>
+      <point x="62.5" y="0.0" type="line"/>
+      <point x="126.5" y="0.0" type="line"/>
+      <point x="126.5" y="434.087" type="line" smooth="yes"/>
+      <point x="126.5" y="557.831"/>
+      <point x="198.519" y="616.784"/>
+      <point x="324.5" y="616.784" type="curve" smooth="yes"/>
+      <point x="450.481" y="616.784"/>
+      <point x="522.5" y="557.831"/>
+      <point x="522.5" y="434.087" type="curve" smooth="yes"/>
+      <point x="522.5" y="0.0" type="line"/>
+      <point x="586.5" y="0.0" type="line"/>
+      <point x="586.5" y="434.298" type="line" smooth="yes"/>
+      <point x="586.5" y="597.088"/>
+      <point x="479.533" y="681.587"/>
+      <point x="324.5" y="681.587" type="curve" smooth="yes"/>
+      <point x="169.467" y="681.587"/>
+      <point x="62.5" y="597.088"/>
+      <point x="62.5" y="434.298" type="curve" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="294.5" y="110.06" type="line"/>
+      <point x="354.5" y="110.06" type="line"/>
+      <point x="354.5" y="777.0" type="line"/>
+      <point x="294.5" y="777.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>U</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>U</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

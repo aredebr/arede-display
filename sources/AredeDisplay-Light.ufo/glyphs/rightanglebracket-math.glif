@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightanglebracket-math" format="2">
+  <advance width="362.0"/>
+  <unicode hex="27E9"/>
+  <outline>
+    <contour>
+      <point x="-1.5" y="-230.0" type="line"/>
+      <point x="65.355" y="-230.0" type="line"/>
+      <point x="339.5" y="211.155" type="line"/>
+      <point x="339.5" y="272.115" type="line"/>
+      <point x="65.355" y="701.0" type="line"/>
+      <point x="-1.5" y="701.0" type="line"/>
+      <point x="289.391" y="244.83" type="line"/>
+      <point x="289.391" y="238.44" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>braceright</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>braceright</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.layer.leftMetricsKey</key>
+      <string>=braceright-4</string>
+    </dict>
+  </lib>
+</glyph>

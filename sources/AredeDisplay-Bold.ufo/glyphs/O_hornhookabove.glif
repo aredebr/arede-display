@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ohornhookabove" format="2">
+  <advance width="657.0"/>
+  <unicode hex="1EDE"/>
+  <anchor x="302.993" y="3.047" name="bottom"/>
+  <anchor x="412.096" y="657.953" name="horn"/>
+  <anchor x="317.212" y="3.047" name="ogonek"/>
+  <anchor x="302.993" y="657.953" name="top"/>
+  <outline>
+    <component base="Ohorn"/>
+    <component base="hookabovecomb.case" xOffset="152.993" yOffset="-3.047"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

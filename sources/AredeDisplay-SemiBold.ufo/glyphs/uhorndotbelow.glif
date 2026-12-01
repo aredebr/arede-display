@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uhorndotbelow" format="2">
+  <advance width="643.188"/>
+  <unicode hex="1EF1"/>
+  <anchor x="267.6" y="0.0" name="bottom"/>
+  <anchor x="507.0" y="494.1" name="horn"/>
+  <anchor x="451.0" y="0.0" name="ogonek"/>
+  <anchor x="270.5" y="494.1" name="top"/>
+  <outline>
+    <component base="uhorn" xOffset="-17.5"/>
+    <component base="dotbelowcomb" xOffset="148.0"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

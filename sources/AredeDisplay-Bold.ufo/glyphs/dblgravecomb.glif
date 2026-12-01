@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblgravecomb" format="2">
+  <unicode hex="030F"/>
+  <anchor x="250.128" y="468.106" name="_top"/>
+  <outline>
+    <contour>
+      <point x="130.999" y="515.937" type="line"/>
+      <point x="235.898" y="515.937" type="line"/>
+      <point x="175.398" y="662.242" type="line"/>
+      <point x="38.172" y="662.242" type="line"/>
+    </contour>
+    <contour>
+      <point x="292.829" y="515.937" type="line"/>
+      <point x="395.387" y="515.937" type="line"/>
+      <point x="347.369" y="662.242" type="line"/>
+      <point x="223.519" y="662.242" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>403</integer>
+    </dict>
+  </lib>
+</glyph>

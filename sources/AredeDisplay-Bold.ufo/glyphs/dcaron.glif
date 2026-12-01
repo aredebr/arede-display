@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dcaron" format="2">
+  <advance width="607.5"/>
+  <unicode hex="010F"/>
+  <note>
+dcaron
+</note>
+  <anchor x="309.49" y="0.0" name="bottom"/>
+  <anchor x="548.693" y="661.005" name="sidecaron"/>
+  <anchor x="548.693" y="495.975" name="strokeB"/>
+  <outline>
+    <component base="d"/>
+    <component base="caroncomb.alt" xOffset="564.031" yOffset="3.108"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>d</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>d</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>lcaron</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

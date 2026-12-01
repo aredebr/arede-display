@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="k" format="2">
+  <advance width="532.381"/>
+  <unicode hex="006B"/>
+  <note>
+k
+</note>
+  <anchor x="265.957" y="0.0" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="50.855" y="0.0" type="line"/>
+      <point x="182.887" y="0.0" type="line"/>
+      <point x="182.887" y="194.989" type="line"/>
+      <point x="201.436" y="194.989" type="line"/>
+      <point x="367.758" y="0.0" type="line"/>
+      <point x="536.612" y="0.0" type="line"/>
+      <point x="305.006" y="256.64" type="line"/>
+      <point x="528.612" y="496.914" type="line"/>
+      <point x="357.667" y="496.914" type="line"/>
+      <point x="201.436" y="316.199" type="line"/>
+      <point x="182.887" y="316.199" type="line"/>
+      <point x="182.887" y="661.0" type="line"/>
+      <point x="50.855" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>l</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

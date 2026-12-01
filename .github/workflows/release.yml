@@ -54,7 +54,7 @@ jobs:
         run: |
           PKG="AredeDisplay-$VERSION"
           mkdir -p "dist/$PKG"
-          cp -r fonts/otf fonts/ttf fonts/webfonts "dist/$PKG/"
+          cp -r fonts/variable fonts/otf fonts/ttf fonts/webfonts "dist/$PKG/"
           cp OFL.txt README.md CHANGELOG.md "dist/$PKG/"
           (cd dist && zip -r "$PKG.zip" "$PKG")
           echo "PKG=$PKG" >> "$GITHUB_ENV"

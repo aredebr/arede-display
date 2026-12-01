@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="M" format="2">
+  <advance width="849.194"/>
+  <unicode hex="004D"/>
+  <note>
+M
+</note>
+  <anchor x="424.597" y="-2.7" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="46.672" y="0.0" type="line"/>
+      <point x="174.449" y="0.0" type="line"/>
+      <point x="174.449" y="548.33" type="line"/>
+      <point x="186.729" y="548.33" type="line"/>
+      <point x="320.173" y="0.0" type="line"/>
+      <point x="529.02" y="0.0" type="line"/>
+      <point x="662.465" y="548.33" type="line"/>
+      <point x="674.745" y="548.33" type="line"/>
+      <point x="674.745" y="0.0" type="line"/>
+      <point x="802.522" y="0.0" type="line"/>
+      <point x="802.522" y="661.0" type="line"/>
+      <point x="568.171" y="661.0" type="line"/>
+      <point x="435.168" y="112.67" type="line"/>
+      <point x="414.026" y="112.67" type="line"/>
+      <point x="281.023" y="661.0" type="line"/>
+      <point x="46.672" y="661.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

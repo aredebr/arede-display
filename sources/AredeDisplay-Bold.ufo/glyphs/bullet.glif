@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bullet" format="2">
+  <advance width="370.118"/>
+  <unicode hex="2022"/>
+  <note>
+bullet
+</note>
+  <outline>
+    <contour>
+      <point x="185.059" y="107.435" type="curve" smooth="yes"/>
+      <point x="264.522" y="107.435"/>
+      <point x="332.167" y="167.624"/>
+      <point x="332.167" y="254.726" type="curve" smooth="yes"/>
+      <point x="332.167" y="339.645"/>
+      <point x="269.979" y="402.016"/>
+      <point x="185.059" y="402.016" type="curve" smooth="yes"/>
+      <point x="100.14" y="402.016"/>
+      <point x="37.952" y="337.462"/>
+      <point x="37.952" y="254.726" type="curve" smooth="yes"/>
+      <point x="37.952" y="171.989"/>
+      <point x="103.414" y="107.435"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parenleft" format="2">
+  <advance width="365.468"/>
+  <unicode hex="0028"/>
+  <note>
+parenleft
+</note>
+  <outline>
+    <contour>
+      <point x="375.151" y="-247.462" type="curve"/>
+      <point x="375.151" y="-134.434" type="line"/>
+      <point x="229.984" y="-134.742"/>
+      <point x="159.07" y="-60.545"/>
+      <point x="159.07" y="118.561" type="curve" smooth="yes"/>
+      <point x="159.07" y="364.709" type="line" smooth="yes"/>
+      <point x="159.07" y="528.122"/>
+      <point x="229.984" y="602.318"/>
+      <point x="375.151" y="602.012" type="curve"/>
+      <point x="375.151" y="718.462" type="line"/>
+      <point x="149.36" y="718.462"/>
+      <point x="31.22" y="604.976"/>
+      <point x="31.22" y="368.346" type="curve" smooth="yes"/>
+      <point x="31.22" y="114.924" type="line" smooth="yes"/>
+      <point x="31.22" y="-137.399"/>
+      <point x="149.36" y="-247.462"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>O</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

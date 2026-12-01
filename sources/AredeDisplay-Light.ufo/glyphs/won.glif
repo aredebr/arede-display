@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="won" format="2">
+  <advance width="879.0"/>
+  <unicode hex="20A9"/>
+  <outline>
+    <contour>
+      <point x="169.899" y="0.0" type="line"/>
+      <point x="288.054" y="0.0" type="line"/>
+      <point x="433.055" y="621.347" type="line"/>
+      <point x="445.945" y="621.347" type="line"/>
+      <point x="590.946" y="0.0" type="line"/>
+      <point x="709.101" y="0.0" type="line"/>
+      <point x="833.028" y="661.0" type="line"/>
+      <point x="767.86" y="661.0" type="line"/>
+      <point x="655.86" y="38.919" type="line"/>
+      <point x="643.053" y="38.919" type="line"/>
+      <point x="498.054" y="661.0" type="line"/>
+      <point x="380.946" y="661.0" type="line"/>
+      <point x="235.947" y="38.919" type="line"/>
+      <point x="223.14" y="38.919" type="line"/>
+      <point x="111.14" y="661.0" type="line"/>
+      <point x="45.972" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="14.5" y="256.848" type="line"/>
+      <point x="864.5" y="256.848" type="line"/>
+      <point x="864.5" y="309.072" type="line"/>
+      <point x="14.5" y="309.072" type="line"/>
+    </contour>
+    <contour>
+      <point x="14.5" y="359.306" type="line"/>
+      <point x="864.5" y="359.306" type="line"/>
+      <point x="864.5" y="411.531" type="line"/>
+      <point x="14.5" y="411.531" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

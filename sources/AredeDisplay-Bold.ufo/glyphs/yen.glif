@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="yen" format="2">
+  <advance width="585.0"/>
+  <unicode hex="00A5"/>
+  <note>
+yen.cap
+</note>
+  <outline>
+    <contour>
+      <point x="223.422" y="0.0" type="line"/>
+      <point x="361.578" y="0.0" type="line"/>
+      <point x="361.578" y="247.618" type="line"/>
+      <point x="382.105" y="256.937" type="line"/>
+      <point x="606.876" y="661.0" type="line"/>
+      <point x="448.768" y="661.0" type="line"/>
+      <point x="302.097" y="387.628" type="line"/>
+      <point x="282.903" y="387.628" type="line"/>
+      <point x="136.232" y="661.0" type="line"/>
+      <point x="-21.876" y="661.0" type="line"/>
+      <point x="202.895" y="256.937" type="line"/>
+      <point x="223.422" y="247.618" type="line"/>
+    </contour>
+    <contour>
+      <point x="64.167" y="92.53" type="line"/>
+      <point x="520.832" y="92.53" type="line"/>
+      <point x="520.832" y="199.324" type="line"/>
+      <point x="64.167" y="199.324" type="line"/>
+    </contour>
+    <contour>
+      <point x="64.167" y="243.01" type="line"/>
+      <point x="520.832" y="243.01" type="line"/>
+      <point x="520.832" y="349.804" type="line"/>
+      <point x="64.167" y="349.804" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

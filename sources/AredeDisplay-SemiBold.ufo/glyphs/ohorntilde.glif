@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorntilde" format="2">
+  <advance width="604.75"/>
+  <unicode hex="1EE1"/>
+  <anchor x="278.2" y="0.0" name="bottom"/>
+  <anchor x="370.9" y="494.1" name="horn"/>
+  <anchor x="290.1" y="0.0" name="ogonek"/>
+  <anchor x="278.2" y="494.1" name="top"/>
+  <outline>
+    <component base="ohorn" xOffset="-17.5"/>
+    <component base="tildecomb" xOffset="58.462" yOffset="28.808"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

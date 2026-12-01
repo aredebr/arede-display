@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ohorngrave" format="2">
+  <advance width="595.0"/>
+  <unicode hex="1EDD"/>
+  <anchor x="281.448" y="0.0" name="bottom"/>
+  <anchor x="381.237" y="485.973" name="horn"/>
+  <anchor x="294.258" y="0.0" name="ogonek"/>
+  <anchor x="281.448" y="485.973" name="top"/>
+  <outline>
+    <component base="ohorn" xOffset="-17.5"/>
+    <component base="gravecomb" xOffset="111.29" yOffset="28.806"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

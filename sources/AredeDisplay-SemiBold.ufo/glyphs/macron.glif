@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macron" format="2">
+  <advance width="375.25"/>
+  <unicode hex="00AF"/>
+  <anchor x="187.625" y="494.125" name="_top"/>
+  <outline>
+    <contour>
+      <point x="26.25" y="568.25" type="line"/>
+      <point x="349.0" y="568.25" type="line"/>
+      <point x="349.0" y="659.25" type="line"/>
+      <point x="26.25" y="659.25" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

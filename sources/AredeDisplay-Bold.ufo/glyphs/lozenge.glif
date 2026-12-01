@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lozenge" format="2">
+  <advance width="585.0"/>
+  <unicode hex="25CA"/>
+  <note>
+lozenge
+</note>
+  <outline>
+    <contour>
+      <point x="187.512" y="0.0" type="line"/>
+      <point x="397.488" y="0.0" type="line"/>
+      <point x="560.694" y="330.5" type="line"/>
+      <point x="397.488" y="661.0" type="line"/>
+      <point x="187.512" y="661.0" type="line"/>
+      <point x="24.306" y="330.5" type="line"/>
+    </contour>
+    <contour>
+      <point x="282.429" y="103.26" type="line"/>
+      <point x="172.305" y="330.501" type="line"/>
+      <point x="282.43" y="557.637" type="line"/>
+      <point x="302.57" y="557.637" type="line"/>
+      <point x="412.697" y="330.501" type="line"/>
+      <point x="302.571" y="103.26" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

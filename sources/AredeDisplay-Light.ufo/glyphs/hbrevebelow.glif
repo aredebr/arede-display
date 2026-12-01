@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hbrevebelow" format="2">
+  <advance width="576.75"/>
+  <unicode hex="1E2B"/>
+  <anchor x="291.187" y="0.0" name="bottom"/>
+  <anchor x="39.76" y="485.973" name="strokeA"/>
+  <anchor x="100.145" y="661.0" name="top"/>
+  <outline>
+    <component base="h"/>
+    <component base="brevebelowcomb" xOffset="92.175"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

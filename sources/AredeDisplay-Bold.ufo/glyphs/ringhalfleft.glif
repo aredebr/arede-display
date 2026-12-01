@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringhalfleft" format="2">
+  <advance width="205.914"/>
+  <unicode hex="02BF"/>
+  <outline>
+    <contour>
+      <point x="175.962" y="444.225" type="curve"/>
+      <point x="175.962" y="532.939" type="line"/>
+      <point x="136.078" y="532.939"/>
+      <point x="109.242" y="551.535"/>
+      <point x="109.242" y="584.098" type="curve" smooth="yes"/>
+      <point x="109.242" y="616.661"/>
+      <point x="136.078" y="635.258"/>
+      <point x="175.962" y="635.258" type="curve"/>
+      <point x="175.962" y="727.742" type="line"/>
+      <point x="88.037" y="726.816"/>
+      <point x="17.952" y="673.574"/>
+      <point x="17.952" y="584.098" type="curve" smooth="yes"/>
+      <point x="17.952" y="494.601"/>
+      <point x="91.014" y="444.225"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

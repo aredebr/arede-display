@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guilsinglleft" format="2">
+  <advance width="447.376"/>
+  <unicode hex="2039"/>
+  <note>
+guilsinglleft
+</note>
+  <outline>
+    <contour>
+      <point x="391.059" y="3.989" type="line"/>
+      <point x="397.059" y="3.989" type="line"/>
+      <point x="397.059" y="145.57" type="line"/>
+      <point x="166.715" y="238.726" type="line"/>
+      <point x="166.715" y="257.457" type="line"/>
+      <point x="397.059" y="350.613" type="line"/>
+      <point x="397.059" y="492.194" type="line"/>
+      <point x="391.059" y="492.194" type="line"/>
+      <point x="34.5" y="323.29" type="line"/>
+      <point x="34.5" y="172.892" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

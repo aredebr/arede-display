@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb" format="2">
+  <unicode hex="030A"/>
+  <anchor x="142.903" y="468.106" name="_top"/>
+  <outline>
+    <contour>
+      <point x="142.903" y="503.673" type="curve" smooth="yes"/>
+      <point x="196.988" y="503.673"/>
+      <point x="247.543" y="540.955"/>
+      <point x="247.543" y="600.941" type="curve" smooth="yes"/>
+      <point x="247.543" y="658.736"/>
+      <point x="201.32" y="700.641"/>
+      <point x="142.903" y="700.641" type="curve" smooth="yes"/>
+      <point x="84.405" y="700.641"/>
+      <point x="38.172" y="656.616"/>
+      <point x="38.172" y="600.941" type="curve" smooth="yes"/>
+      <point x="38.172" y="545.226"/>
+      <point x="86.58" y="503.673"/>
+    </contour>
+    <contour>
+      <point x="142.903" y="577.842" type="curve" smooth="yes"/>
+      <point x="124.925" y="577.842"/>
+      <point x="114.548" y="588.29"/>
+      <point x="114.548" y="600.941" type="curve" smooth="yes"/>
+      <point x="114.548" y="613.59"/>
+      <point x="124.925" y="624.036"/>
+      <point x="142.903" y="624.036" type="curve" smooth="yes"/>
+      <point x="160.79" y="624.036"/>
+      <point x="171.167" y="613.59"/>
+      <point x="171.167" y="600.941" type="curve" smooth="yes"/>
+      <point x="171.167" y="588.29"/>
+      <point x="160.79" y="577.842"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>313</integer>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greaterequal" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2265"/>
+  <note>
+greaterequal
+</note>
+  <outline>
+    <contour>
+      <point x="82.5" y="130.0" type="line"/>
+      <point x="502.5" y="268.527" type="line"/>
+      <point x="502.5" y="431.473" type="line"/>
+      <point x="82.5" y="570.0" type="line"/>
+      <point x="82.5" y="445.43" type="line"/>
+      <point x="375.108" y="359.366" type="line"/>
+      <point x="375.108" y="340.634" type="line"/>
+      <point x="82.5" y="254.57" type="line"/>
+    </contour>
+    <contour>
+      <point x="83.683" y="0.0" type="line"/>
+      <point x="501.317" y="0.0" type="line"/>
+      <point x="501.317" y="112.753" type="line"/>
+      <point x="83.683" y="112.753" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

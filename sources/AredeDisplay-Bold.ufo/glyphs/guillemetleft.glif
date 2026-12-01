@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemetleft" format="2">
+  <advance width="689.753"/>
+  <unicode hex="00AB"/>
+  <note>
+guillemotleft
+</note>
+  <outline>
+    <contour>
+      <point x="633.436" y="4.172" type="line"/>
+      <point x="639.436" y="4.172" type="line"/>
+      <point x="639.436" y="146.661" type="line"/>
+      <point x="463.645" y="238.726" type="line"/>
+      <point x="463.645" y="257.457" type="line"/>
+      <point x="639.436" y="349.521" type="line"/>
+      <point x="639.436" y="492.011" type="line"/>
+      <point x="633.436" y="492.011" type="line"/>
+      <point x="338.704" y="318.925" type="line"/>
+      <point x="338.704" y="177.258" type="line"/>
+    </contour>
+    <contour>
+      <point x="329.231" y="4.172" type="line"/>
+      <point x="335.231" y="4.172" type="line"/>
+      <point x="335.231" y="146.661" type="line"/>
+      <point x="159.441" y="238.726" type="line"/>
+      <point x="159.441" y="257.457" type="line"/>
+      <point x="335.231" y="349.521" type="line"/>
+      <point x="335.231" y="492.011" type="line"/>
+      <point x="329.231" y="492.011" type="line"/>
+      <point x="34.5" y="318.925" type="line"/>
+      <point x="34.5" y="177.258" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>guilsinglleft</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>guilsinglleft</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

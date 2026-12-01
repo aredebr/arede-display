@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="summation" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2211"/>
+  <note>
+summation
+</note>
+  <outline>
+    <contour>
+      <point x="43.048" y="-200.0" type="line"/>
+      <point x="564.876" y="-200.0" type="line"/>
+      <point x="564.876" y="-81.153" type="line"/>
+      <point x="191.36" y="-81.153" type="line"/>
+      <point x="191.36" y="-70.597" type="line"/>
+      <point x="449.715" y="236.958" type="line"/>
+      <point x="191.36" y="531.597" type="line"/>
+      <point x="191.36" y="542.153" type="line"/>
+      <point x="564.876" y="542.153" type="line"/>
+      <point x="564.876" y="661.0" type="line"/>
+      <point x="43.048" y="661.0" type="line"/>
+      <point x="43.048" y="502.589" type="line"/>
+      <point x="276.393" y="236.958" type="line"/>
+      <point x="43.048" y="-41.589" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

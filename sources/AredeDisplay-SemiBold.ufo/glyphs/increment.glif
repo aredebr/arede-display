@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="increment" format="2">
+  <advance width="585.0"/>
+  <unicode hex="2206"/>
+  <note>
+Delta
+</note>
+  <outline>
+    <contour>
+      <point x="8.875" y="0.0" type="line"/>
+      <point x="576.125" y="0.0" type="line"/>
+      <point x="390.64" y="661.0" type="line"/>
+      <point x="194.36" y="661.0" type="line"/>
+    </contour>
+    <contour>
+      <point x="152.671" y="103.841" type="line"/>
+      <point x="283.898" y="566.514" type="line"/>
+      <point x="301.102" y="566.514" type="line"/>
+      <point x="432.329" y="103.841" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

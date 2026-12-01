@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question" format="2">
+  <advance width="543.562"/>
+  <unicode hex="003F"/>
+  <note>
+question
+</note>
+  <outline>
+    <contour>
+      <point x="199.0" y="204.623" type="line"/>
+      <point x="317.875" y="204.623" type="line"/>
+      <point x="317.875" y="234.736" type="line" smooth="yes"/>
+      <point x="317.875" y="261.094"/>
+      <point x="325.227" y="271.772"/>
+      <point x="350.625" y="282.718" type="curve" smooth="yes"/>
+      <point x="370.438" y="291.257" type="line" smooth="yes"/>
+      <point x="441.968" y="322.085"/>
+      <point x="517.938" y="368.478"/>
+      <point x="517.938" y="481.57" type="curve" smooth="yes"/>
+      <point x="517.938" y="594.997"/>
+      <point x="414.334" y="674.096"/>
+      <point x="273.25" y="674.096" type="curve" smooth="yes"/>
+      <point x="130.131" y="674.096"/>
+      <point x="18.75" y="596.662"/>
+      <point x="18.75" y="465.61" type="curve" smooth="yes"/>
+      <point x="18.75" y="441.491" type="line"/>
+      <point x="136.0" y="441.491" type="line"/>
+      <point x="136.0" y="466.954" type="line" smooth="yes"/>
+      <point x="136.0" y="537.482"/>
+      <point x="195.555" y="573.295"/>
+      <point x="273.25" y="573.295" type="curve" smooth="yes"/>
+      <point x="349.175" y="573.295"/>
+      <point x="400.687" y="539.082"/>
+      <point x="400.687" y="481.57" type="curve" smooth="yes"/>
+      <point x="400.687" y="428.541"/>
+      <point x="366.512" y="402.713"/>
+      <point x="303.187" y="375.417" type="curve" smooth="yes"/>
+      <point x="283.375" y="366.877" type="line" smooth="yes"/>
+      <point x="223.418" y="341.032"/>
+      <point x="199.0" y="302.738"/>
+      <point x="199.0" y="239.121" type="curve" smooth="yes"/>
+    </contour>
+    <component base="period" xOffset="136.1875"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>period</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.shapeOrder</key>
+      <string>CP</string>
+    </dict>
+  </lib>
+</glyph>

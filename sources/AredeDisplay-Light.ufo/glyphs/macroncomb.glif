@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="macroncomb" format="2">
+  <unicode hex="0304"/>
+  <anchor x="210.0" y="486.0" name="_top"/>
+  <anchor x="210.0" y="630.0" name="top"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="578.0" type="line"/>
+      <point x="360.0" y="578.0" type="line"/>
+      <point x="360.0" y="630.0" type="line"/>
+      <point x="60.0" y="630.0" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>420</integer>
+    </dict>
+  </lib>
+</glyph>

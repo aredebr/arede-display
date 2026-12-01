@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Bstroke" format="2">
+  <advance width="647.0"/>
+  <unicode hex="0243"/>
+  <anchor x="122.54" y="352.396" name="stroke"/>
+  <outline>
+    <component base="B"/>
+    <component base="strokemidcomb" xOffset="-36.959" yOffset="-133.604"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

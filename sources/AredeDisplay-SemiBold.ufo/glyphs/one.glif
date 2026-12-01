@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="one" format="2">
+  <advance width="296.0"/>
+  <unicode hex="0031"/>
+  <note>
+one
+</note>
+  <outline>
+    <contour>
+      <point x="139.965" y="0.0" type="line"/>
+      <point x="253.365" y="0.0" type="line"/>
+      <point x="253.365" y="661.0" type="line"/>
+      <point x="140.948" y="661.0" type="line"/>
+      <point x="140.948" y="660.0" type="line"/>
+      <point x="9.965" y="529.058" type="line"/>
+      <point x="9.965" y="407.24" type="line"/>
+      <point x="139.965" y="537.199" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>I</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

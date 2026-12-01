@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dagger" format="2">
+  <advance width="535.0"/>
+  <unicode hex="2020"/>
+  <note>
+dagger.cap
+</note>
+  <outline>
+    <contour>
+      <point x="210.5" y="0.0" type="line"/>
+      <point x="324.5" y="0.0" type="line"/>
+      <point x="324.5" y="373.349" type="line"/>
+      <point x="487.125" y="373.349" type="line"/>
+      <point x="487.125" y="468.42" type="line"/>
+      <point x="324.5" y="468.42" type="line"/>
+      <point x="324.5" y="661.0" type="line"/>
+      <point x="210.5" y="661.0" type="line"/>
+      <point x="210.5" y="468.42" type="line"/>
+      <point x="47.875" y="468.42" type="line"/>
+      <point x="47.875" y="373.349" type="line"/>
+      <point x="210.5" y="373.349" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

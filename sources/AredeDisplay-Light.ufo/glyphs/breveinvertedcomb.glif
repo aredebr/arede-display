@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="breveinvertedcomb" format="2">
+  <unicode hex="0311"/>
+  <anchor x="199.0" y="457.192" name="_top"/>
+  <outline>
+    <contour>
+      <point x="60.0" y="520.303" type="line"/>
+      <point x="116.0" y="520.303" type="line"/>
+      <point x="116.0" y="526.021" type="line" smooth="yes"/>
+      <point x="116.0" y="571.889"/>
+      <point x="143.015" y="601.589"/>
+      <point x="199.0" y="601.589" type="curve" smooth="yes"/>
+      <point x="253.986" y="601.589"/>
+      <point x="281.0" y="571.889"/>
+      <point x="281.0" y="526.021" type="curve" smooth="yes"/>
+      <point x="281.0" y="520.303" type="line"/>
+      <point x="337.0" y="520.303" type="line"/>
+      <point x="337.0" y="525.916" type="line" smooth="yes"/>
+      <point x="337.0" y="607.574"/>
+      <point x="279.058" y="650.911"/>
+      <point x="199.0" y="650.911" type="curve" smooth="yes"/>
+      <point x="117.941" y="650.911"/>
+      <point x="60.0" y="607.574"/>
+      <point x="60.0" y="525.916" type="curve" smooth="yes"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>600</integer>
+    </dict>
+  </lib>
+</glyph>

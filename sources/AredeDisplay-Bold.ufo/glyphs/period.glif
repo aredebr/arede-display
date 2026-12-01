@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period" format="2">
+  <advance width="268.85"/>
+  <unicode hex="002E"/>
+  <note>
+period
+</note>
+  <outline>
+    <contour>
+      <point x="134.425" y="-14.0" type="curve" smooth="yes"/>
+      <point x="190.344" y="-14.0"/>
+      <point x="232.898" y="26.371"/>
+      <point x="232.898" y="84.473" type="curve" smooth="yes"/>
+      <point x="232.898" y="142.575"/>
+      <point x="190.344" y="182.946"/>
+      <point x="134.425" y="182.946" type="curve" smooth="yes"/>
+      <point x="78.505" y="182.946"/>
+      <point x="35.952" y="142.575"/>
+      <point x="35.952" y="84.473" type="curve" smooth="yes"/>
+      <point x="35.952" y="26.371"/>
+      <point x="78.505" y="-14.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

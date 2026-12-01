@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ldot" format="2">
+  <advance width="507.0"/>
+  <unicode hex="013F"/>
+  <anchor x="274.491" y="3.047" name="bottom"/>
+  <anchor x="172.049" y="657.953" name="caron"/>
+  <anchor x="172.233" y="657.953" name="sidecaron"/>
+  <anchor x="113.913" y="657.953" name="top"/>
+  <outline>
+    <component base="L"/>
+    <component base="dotaccentcomb" xOffset="253.912" yOffset="-284.739"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>0</integer>
+          <key>name</key>
+          <string>L</string>
+        </dict>
+        <dict>
+          <key>alignment</key>
+          <integer>-1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>dotaccentcomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.leftMetricsKey</key>
+      <string>L</string>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>L</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/10/02 00:23:38</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>700</integer>
+    <key>capHeight</key>
+    <integer>661</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The Arede Display Project Authors (https://github.com/aredebr/arede-display), derived from Space Grotesk, Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)</string>
+    <key>descender</key>
+    <integer>-214</integer>
+    <key>familyName</key>
+    <string>Arede Display</string>
+    <key>italicAngle</key>
+    <integer>0</integer>
+    <key>openTypeHeadCreated</key>
+    <string>2026/11/30 00:00:00</string>
+    <key>openTypeHheaAscender</key>
+    <integer>984</integer>
+    <key>openTypeHheaDescender</key>
+    <integer>-292</integer>
+    <key>openTypeHheaLineGap</key>
+    <integer>0</integer>
+    <key>openTypeNameDescription</key>
+    <string>Arede Display is the display typeface of the Arede brand: every curve grows out of the hooked r of the arede wordmark. Derived from Space Grotesk.</string>
+    <key>openTypeNameDesigner</key>
+    <string>Marcel Arêde; Marcio Arêde; Florian Karsten; Květoslav Bartoš</string>
+    <key>openTypeNameDesignerURL</key>
+    <string>https://github.com/aredebr/arede-display</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Arede</string>
+    <key>openTypeNameManufacturerURL</key>
+    <string>https://arede.dev.br</string>
+    <key>openTypeNameSampleText</key>
+    <string>A rede é nossa, o sistema é seu.</string>
+    <key>openTypeOS2Selection</key>
+    <array>
+      <integer>7</integer>
+    </array>
+    <key>openTypeOS2StrikeoutPosition</key>
+    <integer>296</integer>
+    <key>openTypeOS2StrikeoutSize</key>
+    <integer>50</integer>
+    <key>openTypeOS2Type</key>
+    <array/>
+    <key>openTypeOS2TypoAscender</key>
+    <integer>984</integer>
+    <key>openTypeOS2TypoDescender</key>
+    <integer>-292</integer>
+    <key>openTypeOS2TypoLineGap</key>
+    <integer>0</integer>
+    <key>openTypeOS2VendorID</key>
+    <string>ARDE</string>
+    <key>openTypeOS2WeightClass</key>
+    <integer>300</integer>
+    <key>openTypeOS2WinAscent</key>
+    <integer>1150</integer>
+    <key>openTypeOS2WinDescent</key>
+    <integer>310</integer>
+    <key>postscriptBlueValues</key>
+    <array>
+      <integer>-6</integer>
+      <integer>0</integer>
+      <integer>494</integer>
+      <integer>500</integer>
+      <integer>661</integer>
+      <integer>671</integer>
+    </array>
+    <key>postscriptOtherBlues</key>
+    <array>
+      <integer>-214</integer>
+      <integer>-200</integer>
+    </array>
+    <key>postscriptStemSnapV</key>
+    <array>
+      <real>113.4</real>
+    </array>
+    <key>postscriptUnderlinePosition</key>
+    <integer>-100</integer>
+    <key>postscriptUnderlineThickness</key>
+    <integer>50</integer>
+    <key>styleName</key>
+    <string>Light</string>
+    <key>unitsPerEm</key>
+    <real>1000.0</real>
+    <key>versionMajor</key>
+    <integer>2</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+    <key>xHeight</key>
+    <integer>486</integer>
+  </dict>
+</plist>

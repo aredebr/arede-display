@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth" format="2">
+  <advance width="652.25"/>
+  <unicode hex="00D0"/>
+  <note>
+Eth
+</note>
+  <anchor x="323.938" y="3.103" name="bottom"/>
+  <anchor x="144.375" y="465.317" name="stroke"/>
+  <anchor x="323.938" y="657.897" name="top"/>
+  <outline>
+    <component base="D"/>
+    <component base="strokemidcomb" xOffset="5.188" yOffset="-28.808"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.ComponentInfo</key>
+      <array>
+        <dict>
+          <key>alignment</key>
+          <integer>1</integer>
+          <key>index</key>
+          <integer>1</integer>
+          <key>name</key>
+          <string>strokemidcomb</string>
+        </dict>
+      </array>
+      <key>com.schriftgestaltung.Glyphs.glyph.rightMetricsKey</key>
+      <string>D</string>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>

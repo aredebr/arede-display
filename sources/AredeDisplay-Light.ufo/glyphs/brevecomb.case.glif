@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb.case" format="2">
+  <anchor x="203.0" y="661.0" name="_top"/>
+  <anchor x="203.0" y="814.001" name="top"/>
+  <outline>
+    <contour>
+      <point x="203.0" y="713.0" type="curve" smooth="yes"/>
+      <point x="294.0" y="713.0"/>
+      <point x="347.0" y="764.0"/>
+      <point x="347.0" y="835.999" type="curve" smooth="yes"/>
+      <point x="347.0" y="839.0" type="line"/>
+      <point x="291.0" y="839.0" type="line"/>
+      <point x="291.0" y="835.999" type="line" smooth="yes"/>
+      <point x="291.0" y="791.0"/>
+      <point x="262.0" y="761.0"/>
+      <point x="203.0" y="761.0" type="curve" smooth="yes"/>
+      <point x="145.0" y="761.0"/>
+      <point x="116.0" y="791.0"/>
+      <point x="116.0" y="835.999" type="curve" smooth="yes"/>
+      <point x="116.0" y="839.0" type="line"/>
+      <point x="60.0" y="839.0" type="line"/>
+      <point x="60.0" y="835.999" type="line" smooth="yes"/>
+      <point x="60.0" y="764.0"/>
+      <point x="112.0" y="713.0"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+      <key>com.schriftgestaltung.Glyphs.originalWidth</key>
+      <integer>407</integer>
+    </dict>
+  </lib>
+</glyph>

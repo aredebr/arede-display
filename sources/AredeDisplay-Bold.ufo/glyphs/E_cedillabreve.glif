@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ecedillabreve" format="2">
+  <advance width="519.0"/>
+  <unicode hex="1E1C"/>
+  <anchor x="276.398" y="3.047" name="bottom"/>
+  <anchor x="407.254" y="3.047" name="ogonek"/>
+  <anchor x="278.909" y="657.953" name="top"/>
+  <outline>
+    <component base="E"/>
+    <component base="cedillacomb" xOffset="121.397" yOffset="3.047"/>
+    <component base="brevecomb.case" xOffset="74.909" yOffset="-3.047"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>com.schriftgestaltung.Glyphs.lastChange</key>
+      <string>2020/08/10 18:12:01</string>
+    </dict>
+  </lib>
+</glyph>
