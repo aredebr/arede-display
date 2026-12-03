@@ -77,7 +77,7 @@ The build uses the Google Fonts toolchain (`gftools builder sources/config.yaml`
 
 To refresh the specimen and images after a change: `python3 scripts/make_specimen.py --png` (needs Playwright).
 
-To release, add a `## X.Y.Z — YYYY-MM-DD` section to `CHANGELOG.md`, then run the *Release* workflow from the Actions tab (or push a `vX.Y.Z` tag). Preview the notes with `./scripts/release_notes.sh X.Y.Z`.
+To release, add a `## X.Y.Z — YYYY-MM-DD` section to `CHANGELOG.md`, merge it, wait for *Build* to pass on main, then dispatch *Release* on main with the stable version `X.Y.Z`. Preview the notes with `./scripts/release_notes.sh X.Y.Z`. The workflow builds the ZIP before creating the tag, verifies the uploaded draft asset digest and publishes the draft. It refuses existing tags/releases: never replace a released ZIP. If publication is interrupted after tag or draft creation, inspect the exact tag, draft and qualified asset before any recovery; do not delete or reuse a version automatically.
 
 `scripts/derivation/` records how the fonts were drawn: version 1.0 from Arede Grotesk 1.1, and in `scripts/derivation/v2/` how 2.0 was built from 1.0. It is not part of the build.
 

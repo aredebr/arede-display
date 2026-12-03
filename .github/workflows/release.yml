@@ -1,47 +1,42 @@
 name: Release
 
 on:
-  push:
-    tags: ["v*"]
   workflow_dispatch:
     inputs:
       version:
-        description: "Version to release, e.g. 1.0.0 (creates the tag v<version> on main)"
+        description: "Stable version X.Y.Z to release from qualified main"
         required: true
+        type: string
 
-permissions:
-  contents: write
+permissions: {}
+
+concurrency:
+  group: display-release
+  cancel-in-progress: false
 
 jobs:
-  release:
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    outputs:
+      zip_sha256: ${{ steps.package.outputs.zip_sha256 }}
+    env:
+      VERSION: ${{ inputs.version }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
-      - name: Resolve version
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Check source, version and existing Build proof
         env:
-          INPUT_VERSION: ${{ inputs.version }}
-        run: |
-          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ]; then
-            VERSION="${INPUT_VERSION#v}"
-          else
-            VERSION="${GITHUB_REF_NAME#v}"
-          fi
-          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          echo "TAG=v$VERSION" >> "$GITHUB_ENV"
+          GH_TOKEN: ${{ github.token }}
+        run: ./scripts/publish_release.sh preflight
       - name: Release notes from CHANGELOG
         run: |
           mkdir -p dist
           ./scripts/release_notes.sh "$VERSION" > dist/release-notes.md
-          cat dist/release-notes.md
-      - name: Create tag
-        if: github.event_name == 'workflow_dispatch'
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git tag -a "$TAG" -m "Arede Display $VERSION"
-          git push origin "$TAG"
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
         with:
           python-version: "3.11"
@@ -51,22 +46,43 @@ jobs:
       - name: Build fonts
         run: ./scripts/build.sh
       - name: Package
+        id: package
         run: |
           PKG="AredeDisplay-$VERSION"
           mkdir -p "dist/$PKG"
           cp -r fonts/variable fonts/otf fonts/ttf fonts/webfonts "dist/$PKG/"
           cp OFL.txt README.md CHANGELOG.md "dist/$PKG/"
           (cd dist && zip -r "$PKG.zip" "$PKG")
-          echo "PKG=$PKG" >> "$GITHUB_ENV"
-      - name: Publish release
+          echo "zip_sha256=$(shasum -a 256 "dist/$PKG.zip" | awk '{print $1}')" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: display-release-package
+          path: |
+            dist/*.zip
+            dist/release-notes.md
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+    env:
+      VERSION: ${{ inputs.version }}
+      ZIP_SHA256: ${{ needs.build.outputs.zip_sha256 }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: display-release-package
+          path: release-package
+      - name: Publish verified draft
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "dist/$PKG.zip" --clobber
-          else
-            gh release create "$TAG" "dist/$PKG.zip" \
-              --title "Arede Display $TAG" \
-              --notes-file dist/release-notes.md \
-              --verify-tag
-          fi
+          ./scripts/publish_release.sh publish "release-package/AredeDisplay-$VERSION.zip" release-package/release-notes.md "$ZIP_SHA256"

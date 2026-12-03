@@ -15,6 +15,8 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+      - name: Check release control flow (offline)
+        run: python -m unittest discover -s tests -v
       - name: Install build tools
         run: pip install -r requirements.txt
       - name: Build fonts
