@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Arede Display is now [Arede Tech](https://github.com/arede-br/arede-fonts/tree/main/families/arede-tech), in the arede-br/arede-fonts repository.** Arede Tech 1.000 has the same design as Arede Display 2.0. New versions, issues and documentation are there. This repository stays public, read only, so existing links keep working.
+
 <p align="center"><img src="documentation/cover.png" alt="Arede Display: the arede wordmark and the lowercase alphabet" width="100%"></p>
 
 # Arede Display
